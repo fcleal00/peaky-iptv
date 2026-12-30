@@ -19,7 +19,7 @@ Usage: python3 greedy_refresh.py --out playlists [--check] [--drop-geo]
    - Se a rotina der ❌, abra Actions → o job → o passo vermelho: a última linha
      do erro (ex.: NameError, SyntaxError) diz o arquivo e a linha do problema.
 """
-import argparse, concurrent.futures as cf, csv, io, json, os, re, sys, urllib.request, urllib.error
+import argparse, concurrent.futures as cf, csv, gzip, io, json, os, re, sys, threading, time, urllib.parse, urllib.request, urllib.error
 from datetime import datetime, timezone
 
 # 📘 Organizador (tools/organizar.py): leitura tolerante de listas bagunçadas, limpeza de nomes e organização de
@@ -56,13 +56,13 @@ LABEL_OTHER = "Mundo"
 #      \b = início/fim de palavra · | = "ou" · re.I = ignora maiúsculas/minúsculas.
 #    Atenção: re.compile() precisa SEMPRE de um padrão dentro dos parênteses; vazio dá erro.
 # Legal filter: pay-TV channels only reach free lists through unauthorised restreams.
-#PAY_TV = re.compile(r"\b(telecine|hbo|cinemax|showtime|starz|axn|espn|sportv|premiere|combate|megapix|tnt|warner channel|"
-#                    r"space|sony channel|universal tv|studio universal|fox( sports| channel|\b)|discovery|history( channel)?|a&e|"
-#                    r"lifetime|globonews|multishow|gnt|canal brasil|gloob|cartoon network|disney( channel| junior| xd)?|"
-#                    r"nickelodeon|paramount network|star channel|amc|bandsports|dazn|sky sports|bein|eleven sports)\b", re.I)
-#FAST_HOSTS = ("jmp2.uk", "pluto.tv", "amagi.tv", "samsung", "roku", "plex.tv", "wurl", "xumo", "tubi", "stirr",
-#              "redbox", "lg", "vizio", "rakuten", "youtube", "akamaized.net")
-#IP_HOST = re.compile(r"^[a-z]+://(\d{1,3}\.){3}\d{1,3}([:/]|$)", re.I)
+PAY_TV = re.compile(r"\b(telecine|hbo|cinemax|showtime|starz|axn|espn|sportv|premiere|combate|megapix|tnt|warner channel|"
+                    r"space|sony channel|universal tv|studio universal|fox( sports| channel|\b)|discovery|history( channel)?|a&e|"
+                    r"lifetime|globonews|multishow|gnt|canal brasil|gloob|cartoon network|disney( channel| junior| xd)?|"
+                    r"nickelodeon|paramount network|star channel|amc|bandsports|dazn|sky sports|bein|eleven sports)\b", re.I)
+FAST_HOSTS = ("jmp2.uk", "pluto.tv", "amagi.tv", "samsung", "roku", "plex.tv", "wurl", "xumo", "tubi", "stirr",
+              "redbox", "lg", "vizio", "rakuten", "youtube", "akamaized.net")
+IP_HOST = re.compile(r"^[a-z]+://(\d{1,3}\.){3}\d{1,3}([:/]|$)", re.I)
 # 📘 3) XTREAM_PANEL: formato de painel "Xtream Codes" de IPTV revendido, com usuário e senha no link:
 #       http://servidor:80/USUARIO/SENHA/81599.ts        (canal ao vivo)
 #       http://servidor:80/movie/USUARIO/SENHA/123.mp4   (filme)   /series/... (episódio)
@@ -70,19 +70,19 @@ LABEL_OTHER = "Mundo"
 #    (O app continua aceitando um Xtream SEU, contratado, pela aba Listas → Xtream.)
 #    \d{1,7} = id de 1 a 7 dígitos; (?!streams?/) evita confundir com servidores de vídeo legítimos
 #    (Wowza, Ant Media) que usam caminhos parecidos, como /live/tvhugo/stream/2.m3u8.
-#XTREAM_PANEL = re.compile(r"^https?://[^/]+(/(movie|series)/[^/]+/[^/]+/\d{1,7}\.\w+"
-#                          r"|:\d+/(live/)?[^/]+/(?!streams?/)[^/]+/\d{1,7}(\.ts|\.m3u8)?)$", re.I)
+XTREAM_PANEL = re.compile(r"^https?://[^/]+(/(movie|series)/[^/]+/[^/]+/\d{1,7}\.\w+"
+                          r"|:\d+/(live/)?[^/]+/(?!streams?/)[^/]+/\d{1,7}(\.ts|\.m3u8)?)$", re.I)
 
 
 # 📘 Função = bloco de código reutilizável. Recebe o nome e o link do canal e devolve
 #    o motivo do bloqueio ("ip", "xtream" ou "pay") ou None (Python para "nada") quando está tudo certo.
-#def legal_issue(name, url):
-#    """'ip' for bare-IP restream hosts, 'pay' for pay-TV channels outside official FAST hosts, else None."""
-#    if IP_HOST.match(url): return "ip"
-#    if XTREAM_PANEL.match(url): return "xtream"
-#    host = re.sub(r"^[a-z]+://", "", url.lower()).split("/")[0]
-#    if PAY_TV.search(name) and not any(h in host for h in FAST_HOSTS): return "pay"
-#    return None
+def legal_issue(name, url):
+    """'ip' for bare-IP restream hosts, 'pay' for pay-TV channels outside official FAST hosts, else None."""
+    if IP_HOST.match(url): return "ip"
+    if XTREAM_PANEL.match(url): return "xtream"
+    host = re.sub(r"^[a-z]+://", "", url.lower()).split("/")[0]
+    if PAY_TV.search(name) and not any(h in host for h in FAST_HOSTS): return "pay"
+    return None
 
 
 # 📘 Lê o sources.json. json.load() converte o texto JSON (true/false) em Python (True/False)
@@ -278,12 +278,60 @@ def write_index(out, report=None):
 # 📘 1) lê opções e o sources.json  2) baixa o banco de canais  3) para cada lista: lê, limpa o nome,
 # 📘 FILTRO LEGAL (legal_issue + blocked_names), tira adulto e duplicados, classifica
 # 📘 3b) organizar.py une variantes e organiza filmes/séries/desenhos/clipes  4) --check: testa os links  5) grava as listas, o report.json e o index.json em playlists/.
+# 📘 v2.3 · check_all(merged, out, workers, minutes, report): teste de links dos canais pensado para listas enormes.
+#    • Limite de tempo (--check-minutes, padrão 12): ao estourar, para de testar. O que não foi testado hoje usa o
+#      último resultado guardado; se nunca foi testado, fica ("unknown") e é testado primeiro na próxima rodada.
+#    • Guarda os resultados em playlists/live-cache.json.gz; um canal testado há menos de LIVE_FRESH_H horas não é
+#      testado de novo (útil quando a rotina roda mais de uma vez no dia).
+#    • Testa primeiro a versão principal de cada canal; as reservas (outras qualidades) só quando a principal falha.
+#    • No máximo PER_HOST testes ao mesmo tempo no mesmo servidor (Pluto, Samsung etc. não nos bloqueiam).
+LIVE_FRESH_H, PER_HOST = 20, 8
+
+
+def check_all(merged, out, workers, minutes, report):
+    cpath = os.path.join(out, "live-cache.json.gz")
+    try:
+        with gzip.open(cpath, "rt", encoding="utf-8") as f: cache = json.load(f)
+    except Exception:
+        cache = {}
+    now, stop = time.time(), time.monotonic() + minutes * 60
+    sems, lock = {}, threading.Lock()
+    tested = [0]
+
+    def probe(c):
+        old = cache.get(c["url"])
+        if old and now - old[1] < LIVE_FRESH_H * 3600: return old[0]
+        if time.monotonic() > stop: return old[0] if old else "unknown"
+        host = urllib.parse.urlsplit(c["url"]).netloc
+        with lock: sem = sems.setdefault(host, threading.Semaphore(PER_HOST))
+        with sem:
+            if time.monotonic() > stop: return old[0] if old else "unknown"
+            st = check(c["url"], c["opts"])
+        with lock:
+            cache[c["url"]] = [st, int(time.time())]; tested[0] += 1
+        return st
+
+    def run(items):
+        items = sorted(items, key=lambda c: (cache.get(c["url"]) or [None, 0])[1])   # nunca testados/mais antigos 1º
+        with cf.ThreadPoolExecutor(workers) as ex:
+            for c, st in zip(items, ex.map(probe, items)): c["status"] = st
+    run(merged)
+    alts = [alt for c in merged if c["status"] not in ("alive", "unknown") for alt in c["alternates"]]
+    run(alts)
+    cache = {u: v for u, v in cache.items() if now - v[1] < 30 * 86400}               # esquece o que sumiu há 30 dias
+    with gzip.open(cpath, "wt", encoding="utf-8") as f: json.dump(cache, f, separators=(",", ":"))
+    report["link_check_tested_now"] = tested[0]
+    report["link_check_time_limit_hit"] = time.monotonic() > stop
+    return merged + alts
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="playlists")
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--drop-geo", action="store_true")
     ap.add_argument("--workers", type=int, default=32)
+    ap.add_argument("--check-minutes", type=float, default=12)   # v2.3: tempo máximo do teste de links
     # 📘 argparse lê as opções da linha de comando. No workflow (.yml) chamamos:
     #    python tools/greedy_refresh.py --out playlists --sources sources.json --check
     #    Cada "--algo" usado lá precisa estar declarado aqui; senão o Python recusa.
@@ -294,8 +342,8 @@ def main():
     db = load_database()
     report = {"generated_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
               "database_channels": len(db), "sources": {}, "adult_removed": 0,
-              "duplicates_removed": 0, "invalid_links": 0}#,
-              #"unauthorised_removed": {"ip": 0, "pay": 0, "xtream": 0, "blocked": 0}}
+              "duplicates_removed": 0, "invalid_links": 0,
+              "unauthorised_removed": {"ip": 0, "pay": 0, "xtream": 0, "blocked": 0}}
     merged, seen_url, seen_id = [], set(), {}
     for src in SOURCES:
         text = used = err = None
@@ -316,8 +364,8 @@ def main():
             clean, name_country, quality, lang = clean_name(clean)
             # 📘 Cada canal passa pelo filtro legal antes de ser classificado. Se tiver problema,
             #    soma no relatório (report.json → unauthorised_removed) e "continue" pula para o próximo.
-            #issue = legal_issue(clean, url) or ("blocked" if any(b in clean.lower() for b in BLOCKED) else None)
-            #if issue: report["unauthorised_removed"][issue] += 1; continue
+            issue = legal_issue(clean, url) or ("blocked" if any(b in clean.lower() for b in BLOCKED) else None)
+            if issue: report["unauthorised_removed"][issue] += 1; continue
             typ, types, nsfw = classify(clean, at.get("tvg-id", ""), at.get("group-title", ""), db)
             if nsfw: report["adult_removed"] += 1; continue
             key = url.split("?")[0].rstrip("/").lower()
@@ -349,19 +397,17 @@ def main():
     print(f"✓ organizador: {vod_stats}")
 
     if a.check:
-        streams = merged + [alt for c in merged for alt in c["alternates"]]
-        with cf.ThreadPoolExecutor(a.workers) as ex:
-            for c, st in zip(streams, ex.map(lambda c: check(c["url"], c["opts"]), streams)): c["status"] = st
+        streams = check_all(merged, a.out, a.workers, a.check_minutes, report)
         final = []
         for c in merged:
             options = [c] + c["alternates"]
-            pick = next((s for s in options if s["status"] == "alive"), None) or next((s for s in options if s["status"] == "geo"), None)
+            pick = next((s for s in options if s.get("status") in ("alive", "unknown")), None) or next((s for s in options if s.get("status") == "geo"), None)
             if pick:
                 pick["geo"] = pick["geo"] or pick["status"] == "geo"
                 pick["type"], pick["types"] = c["type"], c["types"]
                 final.append(pick)
         report["dead_removed"] = len(merged) - len(final)
-        report["link_check"] = {s: sum(1 for c in streams if c["status"] == s) for s in ("alive", "geo", "dead")}
+        report["link_check"] = {s: sum(1 for c in streams if c.get("status") == s) for s in ("alive", "geo", "dead", "unknown")}
         merged = final
 
     order = list(TYPES.values())
