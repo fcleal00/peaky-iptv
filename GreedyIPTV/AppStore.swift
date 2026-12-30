@@ -102,7 +102,7 @@ final class AppStore {
     }
 
     // MARK: Repositório GitHub diário (fcleal00/greedy-iptv)
-    static let defaultFeed = "https://raw.githubusercontent.com/fcleal00/greedy-iptv/main/playlists/greedy-all.m3u"
+    static let defaultFeed = "https://raw.githubusercontent.com/fcleal00/peaky-iptv/main/playlists/greedy-all.m3u"
     var repoBase: URL? { customFeedURL.isEmpty ? nil : URL(string: customFeedURL)?.deletingLastPathComponent() }
 
     /// Checks playlists/index.json; when the routine published a new build, reloads channels, on-demand lists and guide.
