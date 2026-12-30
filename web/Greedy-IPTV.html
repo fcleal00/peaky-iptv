@@ -5851,7 +5851,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const store={get(k,d){try{const v=localStorage.getItem('greedy:'+k);return v==null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem('greedy:'+k,JSON.stringify(v))}catch{}}};
 const SEED=$('#seed').textContent.trim(), SEED_DATE='29/12/2026';
 /* Repositório próprio no GitHub, atualizado todo dia pela rotina (GitHub Actions). É carregado ao abrir o app. */
-const DEFAULT_FEED='https://raw.githubusercontent.com/fcleal00/greedy-iptv/main/playlists/greedy-all.m3u';
+const DEFAULT_FEED='https://raw.githubusercontent.com/fcleal00/peaky-iptv/main/playlists/greedy-all.m3u';
 const feedBase=L=>(L&&L.feed||'').replace(/[^/]*$/,'');
 
 /* ---------- fontes abertas ---------- */
