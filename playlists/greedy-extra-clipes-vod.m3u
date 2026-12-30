@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://raw.githubusercontent.com/fcleal00/greedy-iptv/main/playlists/epg.xml.gz"
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/fcleal00/peaky-iptv/main/playlists/epg.xml.gz"
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pgCA35z.png" group-title="Clipes",Deluxe Lounge
 https://jmp2.uk/stvp-CHAJ0500413A
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Hitradio_%C3%963.svg/960px-Hitradio_%C3%963.svg.png" group-title="Clipes",Hitradio O3
