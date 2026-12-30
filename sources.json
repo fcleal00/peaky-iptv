@@ -86,7 +86,7 @@
     {
       "id": "iptv-br-1",
       "country": "BR",
-      "enabled": true,
+      "enabled": false,
       "urls": [
         "https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2026/refs/heads/master/CanaisBR01.m3u8"
       ]
@@ -94,7 +94,7 @@
     {
       "id": "iptv-br-2",
       "country": "BR",
-      "enabled": true,
+      "enabled": false,
       "urls": [
         "https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2026/refs/heads/master/CanaisBR02.m3u8"
       ]
@@ -102,17 +102,17 @@
     {
       "id": "iptv-br-3",
       "country": "BR",
-      "enabled": true,
+      "enabled": false,
       "urls": [
         "https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2026/refs/heads/master/CanaisBR03.m3u8"
       ]
     },
     {
-      "id": "iptv-br-4",
+      "id": "iptv-br",
       "country": "BR",
       "enabled": true,
       "urls": [
-        "https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2026/refs/heads/master/CanaisBR04.m3u8"
+        "https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2026/master/CanaisBR-Completo.m3u8"
       ]
     },
     {
