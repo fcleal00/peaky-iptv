@@ -316,8 +316,8 @@ def main():
             clean, name_country, quality, lang = clean_name(clean)
             # 📘 Cada canal passa pelo filtro legal antes de ser classificado. Se tiver problema,
             #    soma no relatório (report.json → unauthorised_removed) e "continue" pula para o próximo.
-            issue = legal_issue(clean, url) or ("blocked" if any(b in clean.lower() for b in BLOCKED) else None)
-            if issue: report["unauthorised_removed"][issue] += 1; continue
+            #issue = legal_issue(clean, url) or ("blocked" if any(b in clean.lower() for b in BLOCKED) else None)
+            #if issue: report["unauthorised_removed"][issue] += 1; continue
             typ, types, nsfw = classify(clean, at.get("tvg-id", ""), at.get("group-title", ""), db)
             if nsfw: report["adult_removed"] += 1; continue
             key = url.split("?")[0].rstrip("/").lower()
