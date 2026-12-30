@@ -40,7 +40,7 @@ function genreTags(g as String) as String
 end function
 
 function base() as String
-    return "https://raw.githubusercontent.com/fcleal00/greedy-iptv/main/playlists/"
+    return "https://raw.githubusercontent.com/fcleal00/peaky-iptv/main/playlists/"
 end function
 
 function sections() as Object
