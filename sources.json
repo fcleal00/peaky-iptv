@@ -112,7 +112,7 @@
       "country": "BR",
       "enabled": true,
       "urls": [
-        "https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2026/master/CanaisBR-Completo.m3u8"
+        "https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2027/refs/heads/master/Canais.m3u8"
       ]
     },
     {
@@ -120,7 +120,7 @@
       "country": "*",
       "enabled": true,
       "urls": [
-        "https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2026/refs/heads/master/Filmes-Series.m3u8"
+        "https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2027/refs/heads/master/Filmes-Series.m3u8"
       ]
     }
   ],
