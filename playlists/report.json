@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31T02:50:10+00:00",
+  "generated_utc": "2026-12-31T12:17:04+00:00",
   "database_channels": 32394,
   "sources": {
     "free-tv-br": {
@@ -23,20 +23,20 @@
     "iptv-org-us": {
       "ok": true,
       "url": "https://iptv-org.github.io/iptv/countries/us.m3u",
-      "entries": 1539,
-      "new_channels": 1337
+      "entries": 1548,
+      "new_channels": 1340
     },
     "iptv-org-movies": {
       "ok": true,
       "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
-      "entries": 732,
+      "entries": 733,
       "new_channels": 465
     },
     "iptv-org-series": {
       "ok": true,
       "url": "https://iptv-org.github.io/iptv/categories/series.m3u",
-      "entries": 459,
-      "new_channels": 197
+      "entries": 457,
+      "new_channels": 196
     },
     "iptv-org-music": {
       "ok": true,
@@ -58,10 +58,10 @@
     }
   },
   "adult_removed": 0,
-  "duplicates_removed": 1337,
+  "duplicates_removed": 1343,
   "invalid_links": 0,
   "organizador": {
-    "ao_vivo": 3590,
+    "ao_vivo": 3592,
     "variantes_unidas": 49,
     "filmes": 20280,
     "filmes_duplicados": 42156,
@@ -73,35 +73,35 @@
     "clipes": 21,
     "clipes_duplicados": 2
   },
-  "link_check_tested_now": 3897,
+  "link_check_tested_now": 12,
   "link_check_time_limit_hit": false,
-  "dead_removed": 1077,
+  "dead_removed": 1076,
   "link_check": {
-    "alive": 2439,
-    "geo": 182,
-    "dead": 1276,
+    "alive": 2393,
+    "geo": 179,
+    "dead": 1272,
     "unknown": 0
   },
-  "greedy-all.m3u": 2513,
+  "greedy-all.m3u": 2516,
   "greedy-br.m3u": 535,
-  "greedy-us.m3u": 1083,
+  "greedy-us.m3u": 1086,
   "greedy-world.m3u": 895,
-  "greedy-filmes.m3u": 418,
-  "greedy-series.m3u": 153,
-  "greedy-clipes.m3u": 646,
+  "greedy-filmes.m3u": 419,
+  "greedy-series.m3u": 151,
+  "greedy-clipes.m3u": 647,
   "by_type": {
-    "Filmes": 392,
-    "Séries": 127,
+    "Filmes": 393,
+    "Séries": 126,
     "Infantil": 60,
     "Animação": 13,
     "Esportes": 71,
-    "Notícias": 100,
+    "Notícias": 102,
     "Documentários": 42,
-    "Música": 632,
+    "Música": 633,
     "Religioso": 132,
     "Clássicos": 19,
     "Comédia": 20,
-    "Entretenimento": 103,
+    "Entretenimento": 104,
     "Culinária": 13,
     "Estilo de vida": 21,
     "Educação": 42,
@@ -117,6 +117,6 @@
     "Ar livre": 14,
     "Relax": 1,
     "Automóveis": 8,
-    "Geral": 557
+    "Geral": 556
   }
 }
