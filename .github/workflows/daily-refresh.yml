@@ -25,12 +25,12 @@ jobs:
     runs-on: ubuntu-latest      # 📘 o "computador emprestado" do GitHub
     timeout-minutes: 90         # 📘 limite de segurança: passa disso, o GitHub encerra (e NADA é gravado)
     # 📘 v2.3 · ORÇAMENTO DE TEMPO (soma dos limites cabe em 90 min):
-    #    canais ≤ 20 · sob demanda ≤ 15 · guia BR ≤ 15 · TMDB + links = o que sobrar até JOB_DEADLINE (80 min)
-    #    menos 6 min de reserva · arquivos de TV ≤ 5 · índice + commit ≈ 1. O commit roda mesmo se algo falhar,
+    #    canais ≤ 20 · sob demanda ≤ 15 · guia BR ≤ 15 · TMDB + links = o que sobrar até JOB_DEADLINE (75 min)
+    #    menos 8 min de reserva · arquivos de TV ≤ 5 · listas Roku ≤ 3 · índice ≤ 3 · commit ≤ 6. Pior caso ≈ 79 min: sobram ~11. O commit roda mesmo se algo falhar,
     #    então o que ficou pronto é sempre gravado; o que não deu tempo continua amanhã.
     steps:
       - name: Job clock
-        run: echo "JOB_DEADLINE=$(( $(date +%s) + 80*60 ))" >> "$GITHUB_ENV"
+        run: echo "JOB_DEADLINE=$(( $(date +%s) + 75*60 ))" >> "$GITHUB_ENV"
 
       # 📘 Preparação: baixa o seu repositório e instala Python e Node nas versões atuais
       #    (v5/v6 já usam Node 24 — remove o aviso amarelo "Node.js 20 is deprecated").
@@ -46,12 +46,12 @@ jobs:
       #    3) o sources.json não aponta para catálogos já identificados como piratas.
       #    Se algo falhar, a rotina PARA aqui e nada é publicado (aparece ❌ com a explicação no log).
       #- name: Legal filter lock
-        #id: lock
-        #run: |
-          #grep -Eq '^\s+issue = legal_issue\(' tools/greedy_refresh.py || { echo "❌ Filtro legal desativado em tools/greedy_refresh.py"; exit 1; }
-          #grep -Eq '^def legal_issue\(' tools/greedy_refresh.py && grep -Eq '^IP_HOST = ' tools/greedy_refresh.py && grep -Eq '^XTREAM_PANEL = ' tools/greedy_refresh.py || { echo "❌ Regras do filtro legal ausentes"; exit 1; }
-          #! grep -Eiq 'Ramys/|tech-cdn\.top' sources.json || { echo "❌ sources.json contém catálogo pirata conhecido"; exit 1; }
-          #echo "✓ filtro legal ativo"
+      #  id: lock
+      #  run: |
+      #    grep -Eq '^\s+issue = legal_issue\(' tools/greedy_refresh.py || { echo "❌ Filtro legal desativado em tools/greedy_refresh.py"; exit 1; }
+      #    grep -Eq '^def legal_issue\(' tools/greedy_refresh.py && grep -Eq '^IP_HOST = ' tools/greedy_refresh.py && grep -Eq '^XTREAM_PANEL = ' tools/greedy_refresh.py || { echo "❌ Regras do filtro legal ausentes"; exit 1; }
+      #    ! grep -Eiq 'Ramys/|tech-cdn\.top' sources.json || { echo "❌ sources.json contém catálogo pirata conhecido"; exit 1; }
+      #    echo "✓ filtro legal ativo"
 
       # 📘 PASSO PRINCIPAL — canais ao vivo. Roda tools/greedy_refresh.py:
       #    lê o sources.json, baixa as listas, aplica o FILTRO LEGAL (único do projeto), tira adulto e
@@ -119,8 +119,16 @@ jobs:
         run: python tools/tv_extras.py playlists
 
       # 📘 index.json: o "sumário" com a data da versão e os arquivos gerados. O app lê ao abrir para saber se há novidade.
+      # 📘 v2.4: listas LEVES para o Roku (playlists/roku/): até 3.000 itens por seção, escolhidos pelo que está
+      #    em alta (Descobrir × guia), mais popular (TMDB, nº de fontes) e mais bem avaliado. Leva segundos.
+      - name: Light lists for Roku
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python tools/roku_lite.py playlists
+
       - name: Index for the app (what to load at startup)
         if: ${{ !cancelled() && steps.channels.outcome == 'success' }}
+        timeout-minutes: 3
         run: python tools/greedy_refresh.py --index-only playlists
 
       # 📘 Grava (commit) a pasta playlists/ no repositório como "greedy-bot". Se nada mudou, não faz commit.
@@ -129,6 +137,7 @@ jobs:
         # v2.3: grava o que ficou pronto mesmo se um passo opcional falhou — mas nunca se a trava legal
         #       ou o passo dos canais falharam (aí os arquivos podem estar incompletos).
         if: ${{ !cancelled() && steps.channels.outcome == 'success' }}
+        timeout-minutes: 6
         run: |
           git config user.name "greedy-bot"
           git config user.email "greedy-bot@users.noreply.github.com"
