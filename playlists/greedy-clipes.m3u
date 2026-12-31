@@ -1,7 +1,7 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/fcleal00/peaky-iptv/main/playlists/epg.xml.gz"
 #EXTINF:-1 tvg-chno="1" tvg-id="PlusMaisUm.br@HD" tvg-logo="https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png" tvg-country="BR" group-title="Filmes" tvg-categories="Geral;Entretenimento;Filmes;Música",+MaisUm
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
-#EXTINF:-1 tvg-chno="2" tvg-id="globo.sp.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Música",Globo SP
+#EXTINF:-1 tvg-chno="2" tvg-id="globo.sp.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Música" x-sources="6",Globo SP
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168916.ts
 #EXTINF:-1 tvg-chno="3" tvg-id="KpopTVPlay.br@SD" tvg-logo="https://i.imgur.com/Tf0vweF.png" tvg-country="BR" group-title="Música",KpopTV Play
 https://live.kpoptv.top/cdn/index.m3u8
@@ -47,15 +47,15 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594634.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594641.ts
 #EXTINF:-1 tvg-chno="24" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música",RADIO Pagode
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594639.ts
-#EXTINF:-1 tvg-chno="25" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música",RADIO Pop
+#EXTINF:-1 tvg-chno="25" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música" x-sources="2",RADIO Pop
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594633.ts
-#EXTINF:-1 tvg-chno="26" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música",RADIO Pop Rock
+#EXTINF:-1 tvg-chno="26" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música" x-sources="2",RADIO Pop Rock
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594637.ts
 #EXTINF:-1 tvg-chno="27" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música",Radio R&B
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594625.ts
 #EXTINF:-1 tvg-chno="28" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música",RADIO Reggae
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594630.ts
-#EXTINF:-1 tvg-chno="29" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música",RADIO Rock
+#EXTINF:-1 tvg-chno="29" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música" x-sources="2",RADIO Rock
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594631.ts
 #EXTINF:-1 tvg-chno="30" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música",RADIO RomÃ¢nticas
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594650.ts
@@ -113,7 +113,7 @@ https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8
 http://45.226.205.96:48000/play/a0f8/index.m3u8
 #EXTINF:-1 tvg-chno="57" tvg-id="MiMusicaSalsa.us@SD" tvg-logo="https://i.imgur.com/sT91t83.png" tvg-country="US" group-title="Música",Mi Musica Salsa
 http://38.134.250.110:8000/play/a02m/index.m3u8
-#EXTINF:-1 tvg-chno="58" tvg-id="MTVClassic.us@CA" tvg-logo="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png" tvg-country="US" group-title="Música",MTV Classic
+#EXTINF:-1 tvg-chno="58" tvg-id="MTVClassic.us@CA" tvg-logo="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png" tvg-country="US" group-title="Música" x-sources="2",MTV Classic
 https://jmp2.uk/plu-654100b4bdf3cf0008aa49c7.m3u8
 #EXTINF:-1 tvg-chno="59" tvg-id="MTVLive.us@SD" tvg-logo="https://i.imgur.com/3UByLqb.png" tvg-country="US" group-title="Música",MTV Live
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
@@ -254,7 +254,7 @@ https://atomic.streamnet.ro/atomictv.m3u8
 https://master.tucableip.com/audiokisstv/index.m3u8
 #EXTINF:-1 tvg-chno="127" tvg-id="AzaharesRadiovisualMultimedia.ar@SD" tvg-logo="https://i.imgur.com/g1BFoSs.png" tvg-country="AR" group-title="Música",Azahares Radiovisual Multimedia
 https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
-#EXTINF:-1 tvg-chno="128" tvg-id="BalleBalle.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png" tvg-country="IN" group-title="Música",Balle Balle
+#EXTINF:-1 tvg-chno="128" tvg-id="BalleBalle.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png" tvg-country="IN" group-title="Música" x-sources="2",Balle Balle
 https://mcncdndigital.com/worldpunjabitv/index.m3u8
 #EXTINF:-1 tvg-chno="129" tvg-id="BarazaTV.gr@SD" tvg-logo="https://i.imgur.com/TZ1unwF.png" tvg-country="GR" group-title="Música",Baraza TV
 https://eco.streams.ovh:8081/barazatv/tracks-v1a1/mono.m3u8
@@ -356,7 +356,7 @@ https://streamtv.wnetwork.app/elsolnetworktv.m3u8
 https://rtmp.win:3603/live/ellinikosfmlive.m3u8
 #EXTINF:-1 tvg-chno="178" tvg-id="EMITV.ro@SD" tvg-logo="https://i.imgur.com/B5zssCz.png" tvg-country="RO" group-title="Música",EMI TV
 https://hls01ns.antenaplay.ro/hls/emi-tv-sd/index.m3u8
-#EXTINF:-1 tvg-chno="179" tvg-id="EpicMusic.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHOWBOX/images/LOGO_HD/image.png" tvg-country="IN" group-title="Música",Epic Music
+#EXTINF:-1 tvg-chno="179" tvg-id="EpicMusic.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHOWBOX/images/LOGO_HD/image.png" tvg-country="IN" group-title="Música" x-sources="2",Epic Music
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/469/master.m3u8
 #EXTINF:-1 tvg-chno="180" tvg-id="ETVBeats.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVBeats1.png" tvg-country="IN" group-title="Música",ETV Beats
@@ -1077,7 +1077,7 @@ https://channels.trace.plus/Traceprod/CARIBBEAN_hd/index.m3u8
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS_hd/index.m3u8
-#EXTINF:-1 tvg-chno="526" tvg-id="TraceGospel.fr@SD" tvg-logo="https://i.imgur.com/X0UmU3K.png" tvg-country="FR" group-title="Música" tvg-categories="Música;Religioso",Trace Gospel
+#EXTINF:-1 tvg-chno="526" tvg-id="TraceGospel.fr@SD" tvg-logo="https://i.imgur.com/X0UmU3K.png" tvg-country="FR" group-title="Música" tvg-categories="Música;Religioso" x-sources="3",Trace Gospel
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/GOSPEL_FR_hd/index.m3u8
@@ -1121,7 +1121,7 @@ https://channels.trace.plus/Traceprod/AFRICA_EN_hd/index.m3u8
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/TOCA_hd/index.m3u8
-#EXTINF:-1 tvg-chno="537" tvg-id="TraceUrban.fr@SD" tvg-logo="https://i.imgur.com/DLIbUMx.png" tvg-country="FR" group-title="Música",Trace Urban
+#EXTINF:-1 tvg-chno="537" tvg-id="TraceUrban.fr@SD" tvg-logo="https://i.imgur.com/DLIbUMx.png" tvg-country="FR" group-title="Música" x-sources="6",Trace Urban
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-chno="538" tvg-id="TraceVanillaIslands.fr@SD" tvg-logo="https://i.imgur.com/ngF58fe.png" tvg-country="FR" group-title="Música",Trace Vanilla Islands
 #EXTVLCOPT:http-referrer=https://trace.plus
@@ -1179,7 +1179,7 @@ https://media.streambrothers.com:1936/uszqnhpjpa/uszqnhpjpa/playlist.m3u8
 https://live2.tensila.com/onair-v-1.xfm1027/hls/master.m3u8
 #EXTINF:-1 tvg-chno="564" tvg-id="XPTV1.es@SD" tvg-logo="https://i.imgur.com/Ty7GkoN.png" tvg-country="ES" group-title="Música",Xptv1
 https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8
-#EXTINF:-1 tvg-chno="565" tvg-id="YRFMusic.in@SD" tvg-logo="https://i.imgur.com/pKj3F4M.png" tvg-country="IN" group-title="Música",YRF Music
+#EXTINF:-1 tvg-chno="565" tvg-id="YRFMusic.in@SD" tvg-logo="https://i.imgur.com/pKj3F4M.png" tvg-country="IN" group-title="Música" x-sources="2",YRF Music
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
 #EXTINF:-1 tvg-chno="566" tvg-id="ZBMusic.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zbmusic.png" tvg-country="IN" group-title="Música",ZB Music
 https://server.zillarbarta.com/zbmusic/index.m3u8
@@ -1332,7 +1332,7 @@ http://190.61.55.34:2401/play/a06t/index.m3u8
 #EXTINF:-1 tvg-chno="639" tvg-id="TVRodina.bg@SD" tvg-country="BG" group-title="Música",TV Rodina [Geo-blocked]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://shift03.isp.bg/RodinaTV/index.m3u8
-#EXTINF:-1 tvg-chno="640" tvg-id="VantageMusic.ee@HD" tvg-logo="https://vantagetv.ee/vantage_music.png" tvg-country="EE" group-title="Música",Vantage Music [Geo-blocked]
+#EXTINF:-1 tvg-chno="640" tvg-id="VantageMusic.ee@HD" tvg-logo="https://vantagetv.ee/vantage_music.png" tvg-country="EE" group-title="Música" x-sources="2",Vantage Music [Geo-blocked]
 https://hls.lulzy.eu/vmusic_1080/index.m3u8
 #EXTINF:-1 tvg-chno="641" tvg-id="VantageRock.ee@HD" tvg-logo="https://vantagetv.ee/vantage_rock.png" tvg-country="EE" group-title="Música",Vantage Rock [Geo-blocked]
 https://hls.lulzy.eu/vrock_1080/index.m3u8

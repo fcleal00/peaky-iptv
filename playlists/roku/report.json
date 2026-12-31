@@ -1,0 +1,37 @@
+{
+ "br.m3u": {
+  "total": 535,
+  "no_roku": 535,
+  "em_alta": 2,
+  "com_guia": 94
+ },
+ "us.m3u": {
+  "total": 1086,
+  "no_roku": 1086,
+  "em_alta": 5,
+  "com_guia": 255
+ },
+ "world.m3u": {
+  "total": 895,
+  "no_roku": 895,
+  "com_guia": 9
+ },
+ "filmes.m3u": {
+  "total": 18568,
+  "no_roku": 3000,
+  "em_alta": 24
+ },
+ "series.m3u": {
+  "total": 210215,
+  "no_roku": 10121,
+  "em_alta": 23
+ },
+ "desenhos.m3u": {
+  "total": 15870,
+  "no_roku": 3000
+ },
+ "clipes.m3u": {
+  "total": 185,
+  "no_roku": 185
+ }
+}

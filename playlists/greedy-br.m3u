@@ -3,7 +3,7 @@
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
 #EXTINF:-1 tvg-chno="2" tvg-id="AdrenalinaPuraTV.us@Brazil" tvg-logo="https://i.imgur.com/Pvid2iH.png" tvg-country="BR" group-title="Filmes",Adrenalina Pura TV Brazil
 https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8
-#EXTINF:-1 tvg-chno="3" tvg-id="AXN.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-country="BR" group-title="Filmes",AXN
+#EXTINF:-1 tvg-chno="3" tvg-id="AXN.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-country="BR" group-title="Filmes" x-sources="8",AXN
 http://170.83.16.50/AXN/index.m3u8
 #EXTINF:-1 tvg-chno="4" tvg-id="CINDIETV.br@HD" tvg-logo="https://a.jsrdn.com/hls/23208/cindie-tv/logo_20250225_222520_68.png" tvg-country="BR" group-title="Filmes",Cindie TV
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
@@ -17,32 +17,32 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13073.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13075.ts
 #EXTINF:-1 tvg-chno="9" tvg-id="CineTerror.us@BR" tvg-logo="https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png" tvg-country="BR" group-title="Filmes",Cine Terror
 https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
-#EXTINF:-1 tvg-chno="10" tvg-id="cinemax.br" tvg-logo="http://2.bp.blogspot.com/-Pv-Nhnad2FE/XmQd6C0TObI/AAAAAAAACS8/bIFwGCAlgyQPppDIppaHqzF4js5Z4F4aQCK4BGAYYCw/s400/CINEMAX.png" tvg-country="BR" group-title="Filmes",Cinemax
+#EXTINF:-1 tvg-chno="10" tvg-id="cinemax.br" tvg-logo="http://2.bp.blogspot.com/-Pv-Nhnad2FE/XmQd6C0TObI/AAAAAAAACS8/bIFwGCAlgyQPppDIppaHqzF4js5Z4F4aQCK4BGAYYCw/s400/CINEMAX.png" tvg-country="BR" group-title="Filmes" x-sources="6",Cinemax
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/107978.ts
 #EXTINF:-1 tvg-chno="11" tvg-id="ClassiqueTV.br@SD" tvg-logo="https://i.imgur.com/rHxcraT.png" tvg-country="BR" group-title="Filmes",Classique TV
 https://stmv1.srvif.com/classique/classique/playlist.m3u8
-#EXTINF:-1 tvg-chno="12" tvg-id="hbo.br" tvg-logo="http://1.bp.blogspot.com/-KUhkg79gvtE/Xk70Ycy0l6I/AAAAAAAACFU/FSdt9HsRs98gkzltg-oGA049omcb1KWlQCLcBGAsYHQ/s1600/hbo.png" tvg-country="BR" group-title="Filmes" tvg-categories="Filmes;Séries",HBO
+#EXTINF:-1 tvg-chno="12" tvg-id="hbo.br" tvg-logo="http://1.bp.blogspot.com/-KUhkg79gvtE/Xk70Ycy0l6I/AAAAAAAACFU/FSdt9HsRs98gkzltg-oGA049omcb1KWlQCLcBGAsYHQ/s1600/hbo.png" tvg-country="BR" group-title="Filmes" tvg-categories="Filmes;Séries" x-sources="5",HBO
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/94381.ts
-#EXTINF:-1 tvg-chno="13" tvg-id="hbo2.br" tvg-logo="http://1.bp.blogspot.com/-lDifYsJ1bkU/Xk70YgIlO9I/AAAAAAAACFY/H1zNEDSJMCwy4RC_c_8ol0eGstwkb4R7gCLcBGAsYHQ/s1600/hbo2.png" tvg-country="BR" group-title="Filmes" tvg-categories="Filmes;Séries",HBO 2
+#EXTINF:-1 tvg-chno="13" tvg-id="hbo2.br" tvg-logo="http://1.bp.blogspot.com/-lDifYsJ1bkU/Xk70YgIlO9I/AAAAAAAACFY/H1zNEDSJMCwy4RC_c_8ol0eGstwkb4R7gCLcBGAsYHQ/s1600/hbo2.png" tvg-country="BR" group-title="Filmes" tvg-categories="Filmes;Séries" x-sources="7",HBO 2
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/94382.ts
 #EXTINF:-1 tvg-chno="14" tvg-id="MyTimeMovieNetwork.br@SD" tvg-logo="https://i.imgur.com/aiGQtzI.png" tvg-country="BR" group-title="Filmes",MyTime Movie Network
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-chno="15" tvg-id="REDESBC.br@HD" tvg-logo="https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg" tvg-country="BR" group-title="Filmes" tvg-categories="Geral;Filmes;Séries",REDE SBC
 https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
-#EXTINF:-1 tvg-chno="16" tvg-id="TelecinePremium.br@SD" tvg-logo="https://i.imgur.com/uVFgIr8.png" tvg-country="BR" group-title="Filmes",Telecine
+#EXTINF:-1 tvg-chno="16" tvg-id="TelecinePremium.br@SD" tvg-logo="https://i.imgur.com/uVFgIr8.png" tvg-country="BR" group-title="Filmes" x-sources="7",Telecine
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://45.185.15.154:9080/stream/28/index.m3u8
-#EXTINF:-1 tvg-chno="17" tvg-id="telecine.action.br" tvg-logo="http://1.bp.blogspot.com/-pIwQ4jpCaSA/Xk70h2WvMuI/AAAAAAAACG8/H7IRhohaMuIRdiA7vvJOAP8WhylZVCw8ACLcBGAsYHQ/s1600/tcaction.png" tvg-country="BR" group-title="Filmes",Telecine Action
+#EXTINF:-1 tvg-chno="17" tvg-id="telecine.action.br" tvg-logo="http://1.bp.blogspot.com/-pIwQ4jpCaSA/Xk70h2WvMuI/AAAAAAAACG8/H7IRhohaMuIRdiA7vvJOAP8WhylZVCw8ACLcBGAsYHQ/s1600/tcaction.png" tvg-country="BR" group-title="Filmes" x-sources="2",Telecine Action
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/94375.ts
-#EXTINF:-1 tvg-chno="18" tvg-id="telecine.cult.br" tvg-logo="http://1.bp.blogspot.com/-go0Q-i5-gEw/Xk70ifHdr9I/AAAAAAAACHA/PL_wMnAt6vsZQE9RyxKOag5sPDO2MxDugCLcBGAsYHQ/s1600/tccult.png" tvg-country="BR" group-title="Filmes",Telecine CULT
+#EXTINF:-1 tvg-chno="18" tvg-id="telecine.cult.br" tvg-logo="http://1.bp.blogspot.com/-go0Q-i5-gEw/Xk70ifHdr9I/AAAAAAAACHA/PL_wMnAt6vsZQE9RyxKOag5sPDO2MxDugCLcBGAsYHQ/s1600/tccult.png" tvg-country="BR" group-title="Filmes" x-sources="7",Telecine CULT
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/94376.ts
-#EXTINF:-1 tvg-chno="19" tvg-id="telecine.fun.br" tvg-logo="http://2.bp.blogspot.com/-U4WH_IfwjL0/Xk81J1ihAbI/AAAAAAAACKE/zz1a5trjqeEu6PQbXNbrpKDe2ZXf7qWSgCK4BGAYYCw/s400/TELECINE%2BFUN.png" tvg-country="BR" group-title="Filmes",Telecine FUN
+#EXTINF:-1 tvg-chno="19" tvg-id="telecine.fun.br" tvg-logo="http://2.bp.blogspot.com/-U4WH_IfwjL0/Xk81J1ihAbI/AAAAAAAACKE/zz1a5trjqeEu6PQbXNbrpKDe2ZXf7qWSgCK4BGAYYCw/s400/TELECINE%2BFUN.png" tvg-country="BR" group-title="Filmes" x-sources="7",Telecine FUN
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/94377.ts
-#EXTINF:-1 tvg-chno="20" tvg-id="telecine.pipoca.br" tvg-logo="http://1.bp.blogspot.com/-AR2UtKP1imM/Xk70ib8bFkI/AAAAAAAACHE/mopV-HfjVZoE3syeonIwTfcaDNasRwnrQCLcBGAsYHQ/s1600/tcpipoca.png" tvg-country="BR" group-title="Filmes",Telecine Pipoca
+#EXTINF:-1 tvg-chno="20" tvg-id="telecine.pipoca.br" tvg-logo="http://1.bp.blogspot.com/-AR2UtKP1imM/Xk70ib8bFkI/AAAAAAAACHE/mopV-HfjVZoE3syeonIwTfcaDNasRwnrQCLcBGAsYHQ/s1600/tcpipoca.png" tvg-country="BR" group-title="Filmes" x-sources="7",Telecine Pipoca
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/94378.ts
-#EXTINF:-1 tvg-chno="21" tvg-id="telecine.touch.br" tvg-logo="http://1.bp.blogspot.com/-xmlHLAgtCtc/Xk70jtK4nZI/AAAAAAAACHM/YTFmhUzOS3Qca5jxGg5O5-AKGgAXFbPLQCLcBGAsYHQ/s1600/tctouch.png" tvg-country="BR" group-title="Filmes",Telecine Touch
+#EXTINF:-1 tvg-chno="21" tvg-id="telecine.touch.br" tvg-logo="http://1.bp.blogspot.com/-xmlHLAgtCtc/Xk70jtK4nZI/AAAAAAAACHM/YTFmhUzOS3Qca5jxGg5O5-AKGgAXFbPLQCLcBGAsYHQ/s1600/tctouch.png" tvg-country="BR" group-title="Filmes" x-sources="7",Telecine Touch
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/94380.ts
-#EXTINF:-1 tvg-chno="22" tvg-id="tnt.series.br" tvg-logo="http://2.bp.blogspot.com/-y7VHTV5DRjI/XmQJE5dYI6I/AAAAAAAACRc/Elj48OGVvq0c0xzuK0Ksgct432_EKU1xgCK4BGAYYCw/s400/TNT%2BSERIES.png" tvg-country="BR" group-title="Séries",TNT Séries
+#EXTINF:-1 tvg-chno="22" tvg-id="tnt.series.br" tvg-logo="http://2.bp.blogspot.com/-y7VHTV5DRjI/XmQJE5dYI6I/AAAAAAAACRc/Elj48OGVvq0c0xzuK0Ksgct432_EKU1xgCK4BGAYYCw/s400/TNT%2BSERIES.png" tvg-country="BR" group-title="Séries" x-sources="6",TNT Séries
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/108184.ts
 #EXTINF:-1 tvg-chno="23" tvg-id="TVSeries.br@SD" tvg-logo="https://i.imgur.com/Ff5mj0o.png" tvg-country="BR" group-title="Séries",TV Series
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
@@ -53,21 +53,21 @@ https://awtv.nuvemplay.live/hls/stream.m3u8
 https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8
 #EXTINF:-1 tvg-chno="26" tvg-id="BobEsponjaCalcaQuadrada.us@BR" tvg-logo="https://images.pluto.tv/channels/62545c0b002f4b0007688b61/colorLogoPNG.png" tvg-country="BR" group-title="Infantil",Bob Esponja Calca Quadrada
 https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
-#EXTINF:-1 tvg-chno="27" tvg-id="cartoon.network.br" tvg-logo="http://1.bp.blogspot.com/-aondLW2i3Nw/Xk70ObLd84I/AAAAAAAACDk/UaL7ElNQW-AaFhG-9gEv2FSWp28Cci5hACLcBGAsYHQ/s1600/cartoonnetwork.png" tvg-country="BR" group-title="Infantil",Cartoon Netwoork
+#EXTINF:-1 tvg-chno="27" tvg-id="cartoon.network.br" tvg-logo="http://1.bp.blogspot.com/-aondLW2i3Nw/Xk70ObLd84I/AAAAAAAACDk/UaL7ElNQW-AaFhG-9gEv2FSWp28Cci5hACLcBGAsYHQ/s1600/cartoonnetwork.png" tvg-country="BR" group-title="Infantil" x-sources="6",Cartoon Netwoork
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/125439.ts
 #EXTINF:-1 tvg-chno="28" tvg-id="CartoonNetworkLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="BR" group-title="Infantil" tvg-categories="Animação;Infantil",Cartoon Network Latin America Brazil
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
-#EXTINF:-1 tvg-chno="29" tvg-id="cartoonito.br" tvg-logo="http://1.bp.blogspot.com/-n17CiRTaCyE/Xk70Nj_rjpI/AAAAAAAACDc/TsDf_fpQBlosivwrkLjoygIHYogbaV70ACLcBGAsYHQ/s1600/boomerang.png" tvg-country="BR" group-title="Infantil",Cartoonito
+#EXTINF:-1 tvg-chno="29" tvg-id="cartoonito.br" tvg-logo="http://1.bp.blogspot.com/-n17CiRTaCyE/Xk70Nj_rjpI/AAAAAAAACDc/TsDf_fpQBlosivwrkLjoygIHYogbaV70ACLcBGAsYHQ/s1600/boomerang.png" tvg-country="BR" group-title="Infantil" x-sources="5",Cartoonito
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13503.ts
 #EXTINF:-1 tvg-chno="30" tvg-id="CartoonitoLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" tvg-country="BR" group-title="Infantil" tvg-categories="Animação;Infantil",Cartoonito Latin America Brazil
 https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8
-#EXTINF:-1 tvg-chno="31" tvg-id="discovery.kids.br" tvg-logo="http://1.bp.blogspot.com/-2AIyN1vVYJ4/Xk70P2tZPSI/AAAAAAAACD4/dB9uQ47TzcAMEu4qJU-lYcaBoscJWYKhgCLcBGAsYHQ/s1600/discoverykids.png" tvg-country="BR" group-title="Infantil",Discovery KIDS
+#EXTINF:-1 tvg-chno="31" tvg-id="discovery.kids.br" tvg-logo="http://1.bp.blogspot.com/-2AIyN1vVYJ4/Xk70P2tZPSI/AAAAAAAACD4/dB9uQ47TzcAMEu4qJU-lYcaBoscJWYKhgCLcBGAsYHQ/s1600/discoverykids.png" tvg-country="BR" group-title="Infantil" x-sources="5",Discovery KIDS
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8742.ts
 #EXTINF:-1 tvg-chno="32" tvg-id="DiscoveryKidsLatinAmerica.us@Brazil" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" tvg-country="BR" group-title="Infantil",Discovery Kids Latin America Brazil
 https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8
-#EXTINF:-1 tvg-chno="33" tvg-id="gloob.br" tvg-logo="http://1.bp.blogspot.com/-_Sup4b2u1Fw/Xk70XYrRbSI/AAAAAAAACFM/dltfrlbQAWw-oxFUijzgnnskPf-06OVJACLcBGAsYHQ/s1600/gloob.png" tvg-country="BR" group-title="Infantil",Gloob
+#EXTINF:-1 tvg-chno="33" tvg-id="gloob.br" tvg-logo="http://1.bp.blogspot.com/-_Sup4b2u1Fw/Xk70XYrRbSI/AAAAAAAACFM/dltfrlbQAWw-oxFUijzgnnskPf-06OVJACLcBGAsYHQ/s1600/gloob.png" tvg-country="BR" group-title="Infantil" x-sources="4",Gloob
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13526.ts
-#EXTINF:-1 tvg-chno="34" tvg-id="gloobinho.br" tvg-logo="http://im.pkweb.ca:80/images/918911a351d5b29b741b68282ba16536.png" tvg-country="BR" group-title="Infantil",Gloobinho
+#EXTINF:-1 tvg-chno="34" tvg-id="gloobinho.br" tvg-logo="http://im.pkweb.ca:80/images/918911a351d5b29b741b68282ba16536.png" tvg-country="BR" group-title="Infantil" x-sources="2",Gloobinho
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/69037.ts
 #EXTINF:-1 tvg-chno="35" tvg-id="KuriakosKids.pt@SD" tvg-logo="https://i.imgur.com/SRX6EPY.png" tvg-country="BR" group-title="Infantil" tvg-categories="Animação;Infantil;Religioso",Kuriakos Kids
 https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
@@ -80,13 +80,13 @@ https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
 http://170.83.16.50/TOONCAST/index.m3u8
 #EXTINF:-1 tvg-chno="39" tvg-id="DreamWorksChannelLatinAmerica.us@Brazil" tvg-logo="https://i.imgur.com/mZnH8ep.png" tvg-country="BR" group-title="Animação",DreamWorks Channel Latin America Brazil
 https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8
-#EXTINF:-1 tvg-chno="40" tvg-id="BandSports.br@SD" tvg-logo="https://i.imgur.com/EuPvzJe.png" tvg-country="BR" group-title="Esportes",Band Sports
+#EXTINF:-1 tvg-chno="40" tvg-id="BandSports.br@SD" tvg-logo="https://i.imgur.com/EuPvzJe.png" tvg-country="BR" group-title="Esportes" x-sources="6",Band Sports
 http://170.83.16.50/BAND_SPORTS/index.m3u8
-#EXTINF:-1 tvg-chno="41" tvg-id="combate.br" tvg-logo="http://1.bp.blogspot.com/-ya115tslPUU/Xk70OyJbtYI/AAAAAAAACDs/dp5hFTRJ54cf0cv0c855d-MKSr5ov_-xgCLcBGAsYHQ/s1600/combate.png" tvg-country="BR" group-title="Esportes",Combate
+#EXTINF:-1 tvg-chno="41" tvg-id="combate.br" tvg-logo="http://1.bp.blogspot.com/-ya115tslPUU/Xk70OyJbtYI/AAAAAAAACDs/dp5hFTRJ54cf0cv0c855d-MKSr5ov_-xgCLcBGAsYHQ/s1600/combate.png" tvg-country="BR" group-title="Esportes" x-sources="7",Combate
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/81586.ts
-#EXTINF:-1 tvg-chno="42" tvg-id="espn.br" tvg-logo="http://1.bp.blogspot.com/-6WHUXIszhSo/Xk70ThUHf7I/AAAAAAAACEg/SiQTddgay9gyeGmfwBsvm57Fd4glh4wfgCLcBGAsYHQ/s1600/espn.png" tvg-country="BR" group-title="Esportes",ESPN
+#EXTINF:-1 tvg-chno="42" tvg-id="espn.br" tvg-logo="http://1.bp.blogspot.com/-6WHUXIszhSo/Xk70ThUHf7I/AAAAAAAACEg/SiQTddgay9gyeGmfwBsvm57Fd4glh4wfgCLcBGAsYHQ/s1600/espn.png" tvg-country="BR" group-title="Esportes" x-sources="7",ESPN
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/598912.ts
-#EXTINF:-1 tvg-chno="43" tvg-id="espn.3.br" tvg-logo="http://cdn.mitvstatic.com/channels/gt_espn-3_m.png" tvg-country="BR" group-title="Esportes",ESPN 3
+#EXTINF:-1 tvg-chno="43" tvg-id="espn.3.br" tvg-logo="http://cdn.mitvstatic.com/channels/gt_espn-3_m.png" tvg-country="BR" group-title="Esportes" x-sources="2",ESPN 3
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/81588.ts
 #EXTINF:-1 tvg-chno="44" tvg-id="FIFAPlus.uk@Portuguese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-country="BR" group-title="Esportes",FIFA+ Portuguese
 https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
@@ -98,17 +98,17 @@ https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594777.ts
 #EXTINF:-1 tvg-chno="48" tvg-country="BR" group-title="Esportes",Rádio sintonia esportiva RJ
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594806.ts
-#EXTINF:-1 tvg-chno="49" tvg-id="sportv.br" tvg-logo="http://1.bp.blogspot.com/-3oX39I3AE5Q/Xk70hb83MHI/AAAAAAAACG0/xPBRbtnyn_oqMBPSH10X7XlVE_EEFGMbwCLcBGAsYHQ/s1600/sportv.png" tvg-country="BR" group-title="Esportes",Sportv
+#EXTINF:-1 tvg-chno="49" tvg-id="sportv.br" tvg-logo="http://1.bp.blogspot.com/-3oX39I3AE5Q/Xk70hb83MHI/AAAAAAAACG0/xPBRbtnyn_oqMBPSH10X7XlVE_EEFGMbwCLcBGAsYHQ/s1600/sportv.png" tvg-country="BR" group-title="Esportes" x-sources="7",Sportv
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/81591.ts
-#EXTINF:-1 tvg-chno="50" tvg-id="sportv2.br" tvg-logo="http://1.bp.blogspot.com/-FNoe3QHwayQ/Xk70hTvFcCI/AAAAAAAACG4/Ee21A4oE-uAfcrongPBnTZwhkhKo_lA3ACLcBGAsYHQ/s1600/sportv2.png" tvg-country="BR" group-title="Esportes",Sportv 2
+#EXTINF:-1 tvg-chno="50" tvg-id="sportv2.br" tvg-logo="http://1.bp.blogspot.com/-FNoe3QHwayQ/Xk70hTvFcCI/AAAAAAAACG4/Ee21A4oE-uAfcrongPBnTZwhkhKo_lA3ACLcBGAsYHQ/s1600/sportv2.png" tvg-country="BR" group-title="Esportes" x-sources="7",Sportv 2
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/81592.ts
-#EXTINF:-1 tvg-chno="51" tvg-id="sportv3.br" tvg-logo="http://3.bp.blogspot.com/-FUk3-ex0kBg/XmULJDTD3FI/AAAAAAAACVM/mr2-8Jagpj8GeudN3N0mAALQyyI3layTQCK4BGAYYCw/s400/SPORT%2B3.png" tvg-country="BR" group-title="Esportes",Sportv 3
+#EXTINF:-1 tvg-chno="51" tvg-id="sportv3.br" tvg-logo="http://3.bp.blogspot.com/-FUk3-ex0kBg/XmULJDTD3FI/AAAAAAAACVM/mr2-8Jagpj8GeudN3N0mAALQyyI3layTQCK4BGAYYCw/s400/SPORT%2B3.png" tvg-country="BR" group-title="Esportes" x-sources="6",Sportv 3
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/81593.ts
-#EXTINF:-1 tvg-chno="52" tvg-logo="https://i.postimg.cc/RFzPmHS1/xsportes.png" tvg-country="BR" group-title="Esportes",X Sports
+#EXTINF:-1 tvg-chno="52" tvg-logo="https://i.postimg.cc/RFzPmHS1/xsportes.png" tvg-country="BR" group-title="Esportes" x-sources="3",X Sports
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/631630.ts
 #EXTINF:-1 tvg-chno="53" tvg-id="AratuOn.br@SD" tvg-logo="https://i.imgur.com/Ht4jCab.png" tvg-country="BR" group-title="Notícias",Aratu On
 https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
-#EXTINF:-1 tvg-chno="54" tvg-id="band.news.br" tvg-logo="http://1.bp.blogspot.com/-gKeB31JX8Xo/Xk70NkypJQI/AAAAAAAACDY/WvdRe4gJKEUygQHJTlYRheW18D3S3WGDwCLcBGAsYHQ/s1600/bandnews.png" tvg-country="BR" group-title="Notícias",BAND NEWS
+#EXTINF:-1 tvg-chno="54" tvg-id="band.news.br" tvg-logo="http://1.bp.blogspot.com/-gKeB31JX8Xo/Xk70NkypJQI/AAAAAAAACDY/WvdRe4gJKEUygQHJTlYRheW18D3S3WGDwCLcBGAsYHQ/s1600/bandnews.png" tvg-country="BR" group-title="Notícias" x-sources="8",BAND NEWS
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/81596.ts
 #EXTINF:-1 tvg-chno="55" tvg-id="BMCNews.br@SD" tvg-logo="https://i.imgur.com/pOUY2Uz.png" tvg-country="BR" group-title="Notícias",BM&C News
 https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
@@ -116,23 +116,23 @@ https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
 https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
 #EXTINF:-1 tvg-chno="57" tvg-id="CanalMetropolitanodeNoticias.br@SD" tvg-logo="https://i.imgur.com/G0x4xqa.png" tvg-country="BR" group-title="Notícias",Canal Metropolitano de Noticias
 https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8
-#EXTINF:-1 tvg-chno="58" tvg-id="cnn.brasil.br" tvg-logo="http://acstatic.co/logos/canais/cnn.png" tvg-country="BR" group-title="Notícias",CNN Brasil
+#EXTINF:-1 tvg-chno="58" tvg-id="cnn.brasil.br" tvg-logo="http://acstatic.co/logos/canais/cnn.png" tvg-country="BR" group-title="Notícias" x-sources="2",CNN Brasil
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/81597.ts
-#EXTINF:-1 tvg-chno="59" tvg-id="GloboNews.br@SD" tvg-logo="https://i.imgur.com/3yZyaCm.png" tvg-country="BR" group-title="Notícias",GloboNews
+#EXTINF:-1 tvg-chno="59" tvg-id="GloboNews.br@SD" tvg-logo="https://i.imgur.com/3yZyaCm.png" tvg-country="BR" group-title="Notícias" x-sources="2",GloboNews
 http://79.127.238.228:14093
-#EXTINF:-1 tvg-chno="60" tvg-id="gnt.br" tvg-logo="http://3.bp.blogspot.com/-iCbjYIDrwhE/XmP_eN3d_iI/AAAAAAAACQI/gVXF4j0G4Dwz8ZDiKaI8Qgth5DSUrcscgCK4BGAYYCw/s400/GNT.png" tvg-country="BR" group-title="Notícias",GNT
+#EXTINF:-1 tvg-chno="60" tvg-id="gnt.br" tvg-logo="http://3.bp.blogspot.com/-iCbjYIDrwhE/XmP_eN3d_iI/AAAAAAAACQI/gVXF4j0G4Dwz8ZDiKaI8Qgth5DSUrcscgCK4BGAYYCw/s400/GNT.png" tvg-country="BR" group-title="Notícias" x-sources="7",GNT
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/107984.ts
 #EXTINF:-1 tvg-chno="61" tvg-id="J3NEWSTV.br@SD" tvg-logo="https://i.imgur.com/lezIQyL.png" tvg-country="BR" group-title="Notícias",J3news TV
 https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8
-#EXTINF:-1 tvg-chno="62" tvg-id="jovem.pan.news.br" tvg-logo="http://logocanais.ddns.net/Logo/jp.png" tvg-country="BR" group-title="Notícias",Jovem PAN NEWS
+#EXTINF:-1 tvg-chno="62" tvg-id="jovem.pan.news.br" tvg-logo="http://logocanais.ddns.net/Logo/jp.png" tvg-country="BR" group-title="Notícias" x-sources="6",Jovem PAN NEWS
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/108191.ts
 #EXTINF:-1 tvg-chno="63" tvg-id="NERYTV.br@SD" tvg-logo="https://nerytv.pages.dev/logo.png" tvg-country="BR" group-title="Notícias" tvg-categories="Notícias;Geral",NERY TV
 https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8
 #EXTINF:-1 tvg-chno="64" tvg-id="PlenaTV.br@SD" tvg-logo="https://i.imgur.com/lH4RT7b.png" tvg-country="BR" group-title="Notícias",Plena TV
 https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8
-#EXTINF:-1 tvg-chno="65" tvg-id="record.news.br" tvg-logo="http://4.bp.blogspot.com/-nwyV2Oapghc/XmUXf5cBdNI/AAAAAAAACWs/m5dRX93VsokD8xiO7QID692c8KvL8cMUQCK4BGAYYCw/s400/RECORD%2BNEW.png" tvg-country="BR" group-title="Notícias",Record NEWS
+#EXTINF:-1 tvg-chno="65" tvg-id="record.news.br" tvg-logo="http://4.bp.blogspot.com/-nwyV2Oapghc/XmUXf5cBdNI/AAAAAAAACWs/m5dRX93VsokD8xiO7QID692c8KvL8cMUQCK4BGAYYCw/s400/RECORD%2BNEW.png" tvg-country="BR" group-title="Notícias" x-sources="6",Record NEWS
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/9058.ts
-#EXTINF:-1 tvg-chno="66" tvg-id="sbt.br" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQan6WSx6viELo6T7awPofzBEGnINF_DOUcUQ&s" tvg-country="BR" group-title="Notícias",SBT NEWS
+#EXTINF:-1 tvg-chno="66" tvg-id="sbt.br" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQan6WSx6viELo6T7awPofzBEGnINF_DOUcUQ&s" tvg-country="BR" group-title="Notícias" x-sources="11",SBT NEWS
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1129618.ts
 #EXTINF:-1 tvg-chno="67" tvg-id="STZTV.br@SD" tvg-logo="https://i.imgur.com/SeF2I7q.png" tvg-country="BR" group-title="Notícias" tvg-categories="Notícias;Cultura",STZ TV
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
@@ -148,25 +148,25 @@ https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 #EXTINF:-1 tvg-chno="73" tvg-id="TVideoNews.br@SD" tvg-logo="https://i.imgur.com/vstHOYx.png" tvg-country="BR" group-title="Notícias",TVideoNews [Not 24/7]
 https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
-#EXTINF:-1 tvg-chno="74" tvg-id="discovery.br" tvg-logo="http://1.bp.blogspot.com/-gO9KQOa5_VM/Xk70PmiUxFI/AAAAAAAACD0/bActYU1lpyUhbKJQrR-parzrrGHAVIEkgCLcBGAsYHQ/s1600/discoverychannel.png" tvg-country="BR" group-title="Documentários",Discovery Channel
+#EXTINF:-1 tvg-chno="74" tvg-id="discovery.br" tvg-logo="http://1.bp.blogspot.com/-gO9KQOa5_VM/Xk70PmiUxFI/AAAAAAAACD0/bActYU1lpyUhbKJQrR-parzrrGHAVIEkgCLcBGAsYHQ/s1600/discoverychannel.png" tvg-country="BR" group-title="Documentários" x-sources="7",Discovery Channel
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/91396.ts
-#EXTINF:-1 tvg-chno="75" tvg-id="discovery.home.and.health.br" tvg-logo="http://1.bp.blogspot.com/-rcT1Fa94uEY/Xk70QDg9_VI/AAAAAAAACD8/dx5QGsd5jY4q9mzoovf_KlUpuD56__JwQCLcBGAsYHQ/s1600/discoveryhomehealth.png" tvg-country="BR" group-title="Documentários",Discovery HOME & Health
+#EXTINF:-1 tvg-chno="75" tvg-id="discovery.home.and.health.br" tvg-logo="http://1.bp.blogspot.com/-rcT1Fa94uEY/Xk70QDg9_VI/AAAAAAAACD8/dx5QGsd5jY4q9mzoovf_KlUpuD56__JwQCLcBGAsYHQ/s1600/discoveryhomehealth.png" tvg-country="BR" group-title="Documentários" x-sources="6",Discovery HOME & Health
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/91397.ts
-#EXTINF:-1 tvg-chno="76" tvg-id="discovery.science.br" tvg-logo="http://1.bp.blogspot.com/-Nn1tKtDj6sY/Xk70QqLw0DI/AAAAAAAACEA/0RwNd0pPQzsv-qwLGMcUIBRCgLK-Vs50ACLcBGAsYHQ/s1600/discoveryscience.png" tvg-country="BR" group-title="Documentários",Discovery Science
+#EXTINF:-1 tvg-chno="76" tvg-id="discovery.science.br" tvg-logo="http://1.bp.blogspot.com/-Nn1tKtDj6sY/Xk70QqLw0DI/AAAAAAAACEA/0RwNd0pPQzsv-qwLGMcUIBRCgLK-Vs50ACLcBGAsYHQ/s1600/discoveryscience.png" tvg-country="BR" group-title="Documentários" x-sources="6",Discovery Science
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/91402.ts
-#EXTINF:-1 tvg-chno="77" tvg-id="discovery.theater.br" tvg-logo="http://1.bp.blogspot.com/-zmhzL_q8BuE/Xk70Q4GLrTI/AAAAAAAACEE/5VO8WJ7wWMAq17Ha1OP0hbtgrqoF1vFrQCLcBGAsYHQ/s1600/discoverytheater.png" tvg-country="BR" group-title="Documentários",Discovery Theater
+#EXTINF:-1 tvg-chno="77" tvg-id="discovery.theater.br" tvg-logo="http://1.bp.blogspot.com/-zmhzL_q8BuE/Xk70Q4GLrTI/AAAAAAAACEE/5VO8WJ7wWMAq17Ha1OP0hbtgrqoF1vFrQCLcBGAsYHQ/s1600/discoverytheater.png" tvg-country="BR" group-title="Documentários" x-sources="6",Discovery Theater
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/91401.ts
-#EXTINF:-1 tvg-chno="78" tvg-logo="http://2.bp.blogspot.com/-kIUVI9_YPPE/XmP60ycdyPI/AAAAAAAACPY/r6d1IMJFvDQsE-Il4Cic1BnuJN47QvI0ACK4BGAYYCw/s400/TLC.png" tvg-country="BR" group-title="Documentários",Discovery TLC
+#EXTINF:-1 tvg-chno="78" tvg-logo="http://2.bp.blogspot.com/-kIUVI9_YPPE/XmP60ycdyPI/AAAAAAAACPY/r6d1IMJFvDQsE-Il4Cic1BnuJN47QvI0ACK4BGAYYCw/s400/TLC.png" tvg-country="BR" group-title="Documentários" x-sources="2",Discovery TLC
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/91400.ts
-#EXTINF:-1 tvg-chno="79" tvg-id="discovery.turbo.br" tvg-logo="http://1.bp.blogspot.com/--Gnd1cKRE40/Xk70Rq5scQI/AAAAAAAACEI/zJ6OQb7ctNUtUrNztpfVTBOevy9BVW6fwCLcBGAsYHQ/s1600/discoveryturbo.png" tvg-country="BR" group-title="Documentários",Discovery Turbo
+#EXTINF:-1 tvg-chno="79" tvg-id="discovery.turbo.br" tvg-logo="http://1.bp.blogspot.com/--Gnd1cKRE40/Xk70Rq5scQI/AAAAAAAACEI/zJ6OQb7ctNUtUrNztpfVTBOevy9BVW6fwCLcBGAsYHQ/s1600/discoveryturbo.png" tvg-country="BR" group-title="Documentários" x-sources="6",Discovery Turbo
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/91399.ts
-#EXTINF:-1 tvg-chno="80" tvg-id="discovery.world.br" tvg-logo="http://1.bp.blogspot.com/-nb1EQ-vyLXg/Xk70RwCpZSI/AAAAAAAACEM/6W2YKWTTrLEyrgWbh52Q7ixjjsGSlWnhgCLcBGAsYHQ/s1600/discoveryworld.png" tvg-country="BR" group-title="Documentários",Discovery World
+#EXTINF:-1 tvg-chno="80" tvg-id="discovery.world.br" tvg-logo="http://1.bp.blogspot.com/-nb1EQ-vyLXg/Xk70RwCpZSI/AAAAAAAACEM/6W2YKWTTrLEyrgWbh52Q7ixjjsGSlWnhgCLcBGAsYHQ/s1600/discoveryworld.png" tvg-country="BR" group-title="Documentários" x-sources="6",Discovery World
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8758.ts
-#EXTINF:-1 tvg-chno="81" tvg-id="history.2.br" tvg-logo="http://topxz.live/logos/Documentarios/H2.png" tvg-country="BR" group-title="Documentários",History 2
+#EXTINF:-1 tvg-chno="81" tvg-id="history.2.br" tvg-logo="http://topxz.live/logos/Documentarios/H2.png" tvg-country="BR" group-title="Documentários" x-sources="4",History 2
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/304499.ts
-#EXTINF:-1 tvg-chno="82" tvg-id="investigacao.discovery.br" tvg-logo="http://1.bp.blogspot.com/-Gecf4_UVW7Y/Xk70aNhiV0I/AAAAAAAACFs/1iczvzGT0XMxMqNaIWca9KCEgxaiuPuEgCLcBGAsYHQ/s1600/investigationdiscovery.png" tvg-country="BR" group-title="Documentários",Investigação Discovery
+#EXTINF:-1 tvg-chno="82" tvg-id="investigacao.discovery.br" tvg-logo="http://1.bp.blogspot.com/-Gecf4_UVW7Y/Xk70aNhiV0I/AAAAAAAACFs/1iczvzGT0XMxMqNaIWca9KCEgxaiuPuEgCLcBGAsYHQ/s1600/investigationdiscovery.png" tvg-country="BR" group-title="Documentários" x-sources="5",Investigação Discovery
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/91403.ts
-#EXTINF:-1 tvg-chno="83" tvg-id="globo.sp.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Música",Globo SP
+#EXTINF:-1 tvg-chno="83" tvg-id="globo.sp.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Música" x-sources="6",Globo SP
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168916.ts
 #EXTINF:-1 tvg-chno="84" tvg-id="KpopTVPlay.br@SD" tvg-logo="https://i.imgur.com/Tf0vweF.png" tvg-country="BR" group-title="Música",KpopTV Play
 https://live.kpoptv.top/cdn/index.m3u8
@@ -212,15 +212,15 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594634.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594641.ts
 #EXTINF:-1 tvg-chno="105" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música",RADIO Pagode
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594639.ts
-#EXTINF:-1 tvg-chno="106" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música",RADIO Pop
+#EXTINF:-1 tvg-chno="106" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música" x-sources="2",RADIO Pop
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594633.ts
-#EXTINF:-1 tvg-chno="107" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música",RADIO Pop Rock
+#EXTINF:-1 tvg-chno="107" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música" x-sources="2",RADIO Pop Rock
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594637.ts
 #EXTINF:-1 tvg-chno="108" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música",Radio R&B
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594625.ts
 #EXTINF:-1 tvg-chno="109" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música",RADIO Reggae
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594630.ts
-#EXTINF:-1 tvg-chno="110" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música",RADIO Rock
+#EXTINF:-1 tvg-chno="110" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música" x-sources="2",RADIO Rock
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594631.ts
 #EXTINF:-1 tvg-chno="111" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música",RADIO RomÃ¢nticas
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594650.ts
@@ -232,11 +232,11 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594643.ts
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
 #EXTINF:-1 tvg-chno="115" tvg-id="MCMPop.fr@SD" tvg-logo="https://i.imgur.com/j31lBL7.png" tvg-country="BR" group-title="Música",MCM Pop [Geo-blocked]
 http://176.65.153.78:8201/play/a070/index.m3u8
-#EXTINF:-1 tvg-chno="116" tvg-id="cancao.nova.br" tvg-logo="http://1.bp.blogspot.com/-K1CTccK0YKk/XpYinZA_A5I/AAAAAAAACx8/98b9TudE2oktsDPA7dsO4aVQl09POAxeQCK4BGAYYCw/s400/CAN%25C3%2587AO%2BNOVA.png" tvg-country="BR" group-title="Religioso",Canção NOVA
+#EXTINF:-1 tvg-chno="116" tvg-id="cancao.nova.br" tvg-logo="http://1.bp.blogspot.com/-K1CTccK0YKk/XpYinZA_A5I/AAAAAAAACx8/98b9TudE2oktsDPA7dsO4aVQl09POAxeQCK4BGAYYCw/s400/CAN%25C3%2587AO%2BNOVA.png" tvg-country="BR" group-title="Religioso" x-sources="3",Canção NOVA
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/117823.ts
 #EXTINF:-1 tvg-chno="117" tvg-id="DespertarTV.br@HD" tvg-logo="https://res.cloudinary.com/dpkehkbpv/image/upload/v1721839192/logo/mixtv/despertar_tv_ieb2l3.png" tvg-country="BR" group-title="Religioso",Despertar TV
 https://br.conectmy.com.br/DespertarTV/index.m3u8
-#EXTINF:-1 tvg-chno="118" tvg-id="Boomerang.br" tvg-logo="http://1.bp.blogspot.com/-U4SJ0QX3lts/XpYaGWWXXRI/AAAAAAAACxA/NZM1vivsHpM4tvgvlqrw8lfUWydFBkdlgCK4BGAYYCw/s400/tv%2Bevangeliz.png" tvg-country="BR" group-title="Religioso",Evangelizar
+#EXTINF:-1 tvg-chno="118" tvg-id="Boomerang.br" tvg-logo="http://1.bp.blogspot.com/-U4SJ0QX3lts/XpYaGWWXXRI/AAAAAAAACxA/NZM1vivsHpM4tvgvlqrw8lfUWydFBkdlgCK4BGAYYCw/s400/tv%2Bevangeliz.png" tvg-country="BR" group-title="Religioso" x-sources="2",Evangelizar
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/20532.ts
 #EXTINF:-1 tvg-chno="119" tvg-id="GospelCartoon.br@SD" tvg-logo="https://i.imgur.com/yxjPno5.png" tvg-country="BR" group-title="Religioso",Gospel Cartoon
 https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
@@ -244,17 +244,17 @@ https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 #EXTINF:-1 tvg-chno="121" tvg-id="PlenitudeTV.br@SD" tvg-country="BR" group-title="Religioso",Plenitude TV
 https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
-#EXTINF:-1 tvg-chno="122" tvg-id="RedeGospel.br@SD" tvg-logo="https://i.imgur.com/mttSwgO.png" tvg-country="BR" group-title="Religioso",Rede Gospel
+#EXTINF:-1 tvg-chno="122" tvg-id="RedeGospel.br@SD" tvg-logo="https://i.imgur.com/mttSwgO.png" tvg-country="BR" group-title="Religioso" x-sources="2",Rede Gospel
 https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 #EXTINF:-1 tvg-chno="123" tvg-id="RedeSeculo21.br@SD" tvg-country="BR" group-title="Religioso",Rede Seculo 21
 http://186.219.52.187/seculo21/index.m3u8
-#EXTINF:-1 tvg-chno="124" tvg-id="RedeVida.br@SD" tvg-logo="https://i.imgur.com/mP1qfp2.png" tvg-country="BR" group-title="Religioso",Rede Vida
+#EXTINF:-1 tvg-chno="124" tvg-id="RedeVida.br@SD" tvg-logo="https://i.imgur.com/mP1qfp2.png" tvg-country="BR" group-title="Religioso" x-sources="2",Rede Vida
 http://46.151.196.223:14244
-#EXTINF:-1 tvg-chno="125" tvg-id="RITTV.br@SD" tvg-logo="https://i.imgur.com/Unjs1wi.png" tvg-country="BR" group-title="Religioso",RIT TV
+#EXTINF:-1 tvg-chno="125" tvg-id="RITTV.br@SD" tvg-logo="https://i.imgur.com/Unjs1wi.png" tvg-country="BR" group-title="Religioso" x-sources="2",RIT TV
 https://acesso.ecast.site:3648/live/ritlive.m3u8
 #EXTINF:-1 tvg-chno="126" tvg-country="BR" group-title="Religioso",Rádio evangélica vida RN
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594772.ts
-#EXTINF:-1 tvg-chno="127" tvg-id="NovoTempo.br@SD" tvg-country="BR" group-title="Religioso",Tempo
+#EXTINF:-1 tvg-chno="127" tvg-id="NovoTempo.br@SD" tvg-country="BR" group-title="Religioso" x-sources="2",Tempo
 http://186.219.52.187/novo_tempo/index.m3u8
 #EXTINF:-1 tvg-chno="128" tvg-id="TVEvangelizar.br@SD" tvg-logo="https://i.imgur.com/IrYR7Kp.png" tvg-country="BR" group-title="Religioso",TV Evangelizar
 http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
@@ -262,7 +262,7 @@ http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
 https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
 #EXTINF:-1 tvg-chno="130" tvg-id="TVPadreCicero.br@SD" tvg-logo="https://i.imgur.com/Y7b29VG.png" tvg-country="BR" group-title="Religioso",TV Padre Cicero
 https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
-#EXTINF:-1 tvg-chno="131" tvg-id="TVPaiEterno.br@SD" tvg-logo="https://i.imgur.com/iuoXchN.png" tvg-country="BR" group-title="Religioso",TV Pai Eterno
+#EXTINF:-1 tvg-chno="131" tvg-id="TVPaiEterno.br@SD" tvg-logo="https://i.imgur.com/iuoXchN.png" tvg-country="BR" group-title="Religioso" x-sources="2",TV Pai Eterno
 http://186.219.52.187/pai_eterno/index.m3u8
 #EXTINF:-1 tvg-chno="132" tvg-id="TVTerceiroAnjo.br@SD" tvg-logo="https://i.imgur.com/PExKWNv.png" tvg-country="BR" group-title="Religioso",TV Terceiro Anjo
 https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8
@@ -325,23 +325,23 @@ http://186.219.52.187/agro_canal/index.m3u8
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
 #EXTINF:-1 tvg-chno="161" tvg-id="CanalFDR.br@SD" tvg-logo="https://i.imgur.com/7SE4CkE.png" tvg-country="BR" group-title="Educação" tvg-categories="Geral;Educação",Canal FDR
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
-#EXTINF:-1 tvg-chno="162" tvg-id="CanalFutura.br@SD" tvg-logo="https://i.imgur.com/LgynEBC.png" tvg-country="BR" group-title="Educação",Canal Futura
+#EXTINF:-1 tvg-chno="162" tvg-id="CanalFutura.br@SD" tvg-logo="https://i.imgur.com/LgynEBC.png" tvg-country="BR" group-title="Educação" x-sources="2",Canal Futura
 http://170.83.16.50/FUTURA/index.m3u8
 #EXTINF:-1 tvg-chno="163" tvg-id="RedeMinas.br@SD" tvg-logo="https://i.imgur.com/MtQWAHv.png" tvg-country="BR" group-title="Educação",Rede Minas
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 #EXTINF:-1 tvg-chno="164" tvg-id="TVUFOP.br@HD" tvg-logo="https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png" tvg-country="BR" group-title="Educação" tvg-categories="Público;Educação;Cultura",TV UFOP
 https://app.tvufop.com.br/hls/tvufop.m3u8
-#EXTINF:-1 tvg-chno="165" tvg-id="TVERS.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Logotipo_da_TVE_RS.png" tvg-country="BR" group-title="Educação" tvg-categories="Cultura;Educação",TVE RS
+#EXTINF:-1 tvg-chno="165" tvg-id="TVERS.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Logotipo_da_TVE_RS.png" tvg-country="BR" group-title="Educação" tvg-categories="Cultura;Educação" x-sources="2",TVE RS
 http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-chno="166" tvg-id="UnisulTV.br@SD" tvg-logo="https://i.imgur.com/N0TvAFz.png" tvg-country="BR" group-title="Educação" tvg-categories="Educação;Cultura",Unisul TV
 https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
-#EXTINF:-1 tvg-chno="167" tvg-id="ISTV.br@SD" tvg-logo="https://i.imgur.com/RUKVrOH.png" tvg-country="BR" group-title="Educação",ISTV [Not 24/7]
+#EXTINF:-1 tvg-chno="167" tvg-id="ISTV.br@SD" tvg-logo="https://i.imgur.com/RUKVrOH.png" tvg-country="BR" group-title="Educação" x-sources="2",ISTV [Not 24/7]
 https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 #EXTINF:-1 tvg-chno="168" tvg-id="DiscoveryScienceLatinAmerica.us@Brazil" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Science_Channel_logo.svg/1920px-Science_Channel_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="BR" group-title="Ciência",Discovery Science Latin America Brazil
 https://cdn-6.nxplay.com.br/DISCOVERY_SCIENCE/index.m3u8
 #EXTINF:-1 tvg-chno="169" tvg-id="TVParanaTurismo.br@SD" tvg-logo="https://i.imgur.com/I6pKoBd.png" tvg-country="BR" group-title="Viagem",TV Parana Turismo [Not 24/7]
 http://200.189.113.201/hls/tve.m3u8
-#EXTINF:-1 tvg-chno="170" tvg-id="arte.1.br" tvg-logo="http://topxz.live/logos/VARIEDADES/ARTE.png" tvg-country="BR" group-title="Cultura",ARTE 1
+#EXTINF:-1 tvg-chno="170" tvg-id="arte.1.br" tvg-logo="http://topxz.live/logos/VARIEDADES/ARTE.png" tvg-country="BR" group-title="Cultura" x-sources="2",ARTE 1
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/67511.ts
 #EXTINF:-1 tvg-chno="171" tvg-id="curta.br" tvg-logo="http://topxz.live/logos/VARIEDADES/CURTA.png" tvg-country="BR" group-title="Cultura",Curta
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/12948.ts
@@ -349,13 +349,13 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/12948.ts
 https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
 #EXTINF:-1 tvg-chno="173" tvg-id="1001Noites.br@SD" tvg-logo="https://i.imgur.com/dWA9y2J.png" tvg-country="BR" group-title="Compras",1001 Noites
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
-#EXTINF:-1 tvg-chno="174" tvg-id="TVCamara.br" tvg-logo="https://i.imgur.com/UpV2PRk.png" tvg-country="BR" group-title="Legislativo",TV Câmara
+#EXTINF:-1 tvg-chno="174" tvg-id="TVCamara.br" tvg-logo="https://i.imgur.com/UpV2PRk.png" tvg-country="BR" group-title="Legislativo" x-sources="2",TV Câmara
 https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-chno="175" tvg-id="TVAssembleiaPiaui.br@SD" tvg-logo="https://i.imgur.com/eMguSjM.png" tvg-country="BR" group-title="Legislativo",TV Assembleia Piaui [Geo-blocked]
 https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8
 #EXTINF:-1 tvg-chno="176" tvg-id="CanalRural.br@SD" tvg-logo="https://i.imgur.com/w9R9IIX.png" tvg-country="BR" group-title="Ar livre",Canal Rural
 http://186.219.52.187/canal_rural/index.m3u8
-#EXTINF:-1 tvg-chno="177" tvg-id="FishTV.br@SD" tvg-logo="https://www.fishtv.com/public/site/images/logos/fishtv.svg" tvg-country="BR" group-title="Ar livre",Fish TV
+#EXTINF:-1 tvg-chno="177" tvg-id="FishTV.br@SD" tvg-logo="https://www.fishtv.com/public/site/images/logos/fishtv.svg" tvg-country="BR" group-title="Ar livre" x-sources="3",Fish TV
 http://170.83.16.50/FISH_TV/index.m3u8
 #EXTINF:-1 tvg-chno="178" tvg-id="DiscoveryTurboLatinAmerica.us@Brazil" tvg-logo="https://i.imgur.com/1pQPxu3.png" tvg-country="BR" group-title="Automóveis",Discovery Turbo Latin America Brazil
 https://cdn-6.nxplay.com.br/DISCOVERY_TURBO/index.m3u8
@@ -383,7 +383,7 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169273.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169271.ts
 #EXTINF:-1 tvg-chno="190" tvg-logo="http://32q0d.xyz/images/1ff1de774005f8da13f42943881c655f.png" tvg-country="BR" group-title="Geral",A VACA E O Frango
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169272.ts
-#EXTINF:-1 tvg-chno="191" tvg-id="a.and.e.br" tvg-logo="http://1.bp.blogspot.com/-KVAJJtXKXUE/XmQOw0jLTMI/AAAAAAAACRo/GORUzAEatRU7S0MPBE7yXcIRsXTYmwN0QCK4BGAYYCw/s400/A%2526E.png" tvg-country="BR" group-title="Geral",A&E
+#EXTINF:-1 tvg-chno="191" tvg-id="a.and.e.br" tvg-logo="http://1.bp.blogspot.com/-KVAJJtXKXUE/XmQOw0jLTMI/AAAAAAAACRo/GORUzAEatRU7S0MPBE7yXcIRsXTYmwN0QCK4BGAYYCw/s400/A%2526E.png" tvg-country="BR" group-title="Geral" x-sources="5",A&E
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/81599.ts
 #EXTINF:-1 tvg-chno="192" tvg-logo="http://1.bp.blogspot.com/-KVAJJtXKXUE/XmQOw0jLTMI/AAAAAAAACRo/GORUzAEatRU7S0MPBE7yXcIRsXTYmwN0QCK4BGAYYCw/s400/A%2526E.png" tvg-country="BR" group-title="Geral",A&E ²
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/35225.ts
@@ -395,9 +395,9 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169274.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169275.ts
 #EXTINF:-1 tvg-chno="196" tvg-id="AmazonSat.br@SD" tvg-logo="https://i.imgur.com/7rjCS5i.png" tvg-country="BR" group-title="Geral",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
-#EXTINF:-1 tvg-chno="197" tvg-id="amc.br" tvg-logo="http://4.bp.blogspot.com/-BmCyUz8X3A0/XmQWD7ze5gI/AAAAAAAACSA/_d2wlKKsAHYzfU44Qc98JkHlJtpB724-gCK4BGAYYCw/s400/AMC.png" tvg-country="BR" group-title="Geral",AMC
+#EXTINF:-1 tvg-chno="197" tvg-id="amc.br" tvg-logo="http://4.bp.blogspot.com/-BmCyUz8X3A0/XmQWD7ze5gI/AAAAAAAACSA/_d2wlKKsAHYzfU44Qc98JkHlJtpB724-gCK4BGAYYCw/s400/AMC.png" tvg-country="BR" group-title="Geral" x-sources="6",AMC
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/81601.ts
-#EXTINF:-1 tvg-chno="198" tvg-id="animal.planet.br" tvg-logo="http://topxz.live/logos/Documentarios/ANIMAL_PLANET.png" tvg-country="BR" group-title="Geral",Animal Planet
+#EXTINF:-1 tvg-chno="198" tvg-id="animal.planet.br" tvg-logo="http://topxz.live/logos/Documentarios/ANIMAL_PLANET.png" tvg-country="BR" group-title="Geral" x-sources="4",Animal Planet
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/304490.ts
 #EXTINF:-1 tvg-chno="199" tvg-logo="http://32q0d.xyz/images/1ff1de774005f8da13f42943881c655f.png" tvg-country="BR" group-title="Geral",Animaniacs
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169276.ts
@@ -423,15 +423,15 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594821.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169283.ts
 #EXTINF:-1 tvg-chno="210" tvg-logo="http://32q0d.xyz/images/1ff1de774005f8da13f42943881c655f.png" tvg-country="BR" group-title="Geral",BABY Looney Toones
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169284.ts
-#EXTINF:-1 tvg-chno="211" tvg-id="band.bahia.br" tvg-logo="http://1.bp.blogspot.com/-7wD5BCJxD9Y/Xk70MQFgPEI/AAAAAAAACDQ/BpR4PcQ1ou48cOLmC77yc1mz9xkZ0zssgCLcBGAsYHQ/s1600/band_2.png" tvg-country="BR" group-title="Geral",BAND Bahia
+#EXTINF:-1 tvg-chno="211" tvg-id="band.bahia.br" tvg-logo="http://1.bp.blogspot.com/-7wD5BCJxD9Y/Xk70MQFgPEI/AAAAAAAACDQ/BpR4PcQ1ou48cOLmC77yc1mz9xkZ0zssgCLcBGAsYHQ/s1600/band_2.png" tvg-country="BR" group-title="Geral" x-sources="3",BAND Bahia
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1166298.ts
 #EXTINF:-1 tvg-chno="212" tvg-id="band.campinas.br" tvg-logo="http://1.bp.blogspot.com/-7wD5BCJxD9Y/Xk70MQFgPEI/AAAAAAAACDQ/BpR4PcQ1ou48cOLmC77yc1mz9xkZ0zssgCLcBGAsYHQ/s1600/band_2.png" tvg-country="BR" group-title="Geral",BAND Campinas
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/20522.ts
 #EXTINF:-1 tvg-chno="213" tvg-id="band.rj.br" tvg-logo="http://1.bp.blogspot.com/-7wD5BCJxD9Y/Xk70MQFgPEI/AAAAAAAACDQ/BpR4PcQ1ou48cOLmC77yc1mz9xkZ0zssgCLcBGAsYHQ/s1600/band_2.png" tvg-country="BR" group-title="Geral",BAND RJ
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/20524.ts
-#EXTINF:-1 tvg-chno="214" tvg-id="band.rs.br" tvg-logo="http://1.bp.blogspot.com/-7wD5BCJxD9Y/Xk70MQFgPEI/AAAAAAAACDQ/BpR4PcQ1ou48cOLmC77yc1mz9xkZ0zssgCLcBGAsYHQ/s1600/band_2.png" tvg-country="BR" group-title="Geral",BAND RS
+#EXTINF:-1 tvg-chno="214" tvg-id="band.rs.br" tvg-logo="http://1.bp.blogspot.com/-7wD5BCJxD9Y/Xk70MQFgPEI/AAAAAAAACDQ/BpR4PcQ1ou48cOLmC77yc1mz9xkZ0zssgCLcBGAsYHQ/s1600/band_2.png" tvg-country="BR" group-title="Geral" x-sources="3",BAND RS
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/72575.ts
-#EXTINF:-1 tvg-chno="215" tvg-id="band.br" tvg-logo="http://1.bp.blogspot.com/-7wD5BCJxD9Y/Xk70MQFgPEI/AAAAAAAACDQ/BpR4PcQ1ou48cOLmC77yc1mz9xkZ0zssgCLcBGAsYHQ/s1600/band_2.png" tvg-country="BR" group-title="Geral",BAND SP
+#EXTINF:-1 tvg-chno="215" tvg-id="band.br" tvg-logo="http://1.bp.blogspot.com/-7wD5BCJxD9Y/Xk70MQFgPEI/AAAAAAAACDQ/BpR4PcQ1ou48cOLmC77yc1mz9xkZ0zssgCLcBGAsYHQ/s1600/band_2.png" tvg-country="BR" group-title="Geral" x-sources="6",BAND SP
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/107926.ts
 #EXTINF:-1 tvg-chno="216" tvg-logo="http://32q0d.xyz/images/1ff1de774005f8da13f42943881c655f.png" tvg-country="BR" group-title="Geral",Barbie
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169285.ts
@@ -445,7 +445,7 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169288.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169289.ts
 #EXTINF:-1 tvg-chno="221" tvg-logo="http://32q0d.xyz/images/1ff1de774005f8da13f42943881c655f.png" tvg-country="BR" group-title="Geral",BIG BANG Theory
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169211.ts
-#EXTINF:-1 tvg-chno="222" tvg-id="bis.br" tvg-logo="http://4.bp.blogspot.com/-1lBy2BsVKo8/XmP52js4MKI/AAAAAAAACPM/DGdF4eWF2igS-O3RBpQ7TDZjTSCGA9anACK4BGAYYCw/s400/BIS.png" tvg-country="BR" group-title="Geral",BIS
+#EXTINF:-1 tvg-chno="222" tvg-id="bis.br" tvg-logo="http://4.bp.blogspot.com/-1lBy2BsVKo8/XmP52js4MKI/AAAAAAAACPM/DGdF4eWF2igS-O3RBpQ7TDZjTSCGA9anACK4BGAYYCw/s400/BIS.png" tvg-country="BR" group-title="Geral" x-sources="4",BIS
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/107985.ts
 #EXTINF:-1 tvg-chno="223" tvg-id="BoasNovas.br@SD" tvg-logo="https://i.imgur.com/ZqhizdP.png" tvg-country="BR" group-title="Geral",Boas Novas
 https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
@@ -461,9 +461,9 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169293.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169212.ts
 #EXTINF:-1 tvg-chno="229" tvg-logo="http://32q0d.xyz/images/1ff1de774005f8da13f42943881c655f.png" tvg-country="BR" group-title="Geral",Bubble Guppies
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169294.ts
-#EXTINF:-1 tvg-chno="230" tvg-id="canal.brasil.br" tvg-logo="http://vignette.wikia.nocookie.net/tvpediabrasil/images/c/c0/Canalbrasil.jpg/revision/latest?cb=20171106204353&path-prefix=pt-br" tvg-country="BR" group-title="Geral",Canal Brasil
+#EXTINF:-1 tvg-chno="230" tvg-id="canal.brasil.br" tvg-logo="http://vignette.wikia.nocookie.net/tvpediabrasil/images/c/c0/Canalbrasil.jpg/revision/latest?cb=20171106204353&path-prefix=pt-br" tvg-country="BR" group-title="Geral" x-sources="5",Canal Brasil
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/107979.ts
-#EXTINF:-1 tvg-chno="231" tvg-id="CanaldoBoi.br@SD" tvg-logo="https://i.imgur.com/pVM5MhS.png" tvg-country="BR" group-title="Geral",Canal do Boi
+#EXTINF:-1 tvg-chno="231" tvg-id="CanaldoBoi.br@SD" tvg-logo="https://i.imgur.com/pVM5MhS.png" tvg-country="BR" group-title="Geral" x-sources="2",Canal do Boi
 http://170.83.16.50/CANAL_DO_BOI/index.m3u8
 #EXTINF:-1 tvg-chno="232" tvg-id="CanalSete.br@SD" tvg-logo="https://i.imgur.com/0cq0BPp.png" tvg-country="BR" group-title="Geral",Canal Sete
 http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
@@ -471,13 +471,13 @@ http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
 https://video24.mais.uol.com.br/live/6146.m3u8
 #EXTINF:-1 tvg-chno="234" tvg-id="Catve2.br@SD" tvg-logo="https://i.imgur.com/qiVfsfB.png" tvg-country="BR" group-title="Geral",Catve2
 https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8
-#EXTINF:-1 tvg-chno="235" tvg-id="canal.do.criador.br" tvg-logo="http://32q0d.xyz/images/1ff1de774005f8da13f42943881c655f.png" tvg-country="BR" group-title="Geral",Caverna DO Dragãao
+#EXTINF:-1 tvg-chno="235" tvg-id="canal.do.criador.br" tvg-logo="http://32q0d.xyz/images/1ff1de774005f8da13f42943881c655f.png" tvg-country="BR" group-title="Geral" x-sources="2",Caverna DO Dragãao
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169296.ts
-#EXTINF:-1 tvg-chno="236" tvg-logo="http://imgu.top/logos/cazetv.png" tvg-country="BR" group-title="Geral",CAZE TV
+#EXTINF:-1 tvg-chno="236" tvg-logo="http://imgu.top/logos/cazetv.png" tvg-country="BR" group-title="Geral" x-sources="2",CAZE TV
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/245797.ts
 #EXTINF:-1 tvg-chno="237" tvg-logo="http://32q0d.xyz/images/1ff1de774005f8da13f42943881c655f.png" tvg-country="BR" group-title="Geral",Chapolin
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169216.ts
-#EXTINF:-1 tvg-chno="238" tvg-logo="http://32q0d.xyz/images/1ff1de774005f8da13f42943881c655f.png" tvg-country="BR" group-title="Geral",Chaves
+#EXTINF:-1 tvg-chno="238" tvg-logo="http://32q0d.xyz/images/1ff1de774005f8da13f42943881c655f.png" tvg-country="BR" group-title="Geral" x-sources="2",Chaves
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169218.ts
 #EXTINF:-1 tvg-chno="239" tvg-logo="http://32q0d.xyz/images/1ff1de774005f8da13f42943881c655f.png" tvg-country="BR" group-title="Geral",Chaves Animado
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169297.ts
@@ -491,7 +491,7 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169299.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169301.ts
 #EXTINF:-1 tvg-chno="244" tvg-logo="http://32q0d.xyz/images/1ff1de774005f8da13f42943881c655f.png" tvg-country="BR" group-title="Geral",Coelho Ricochete
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169302.ts
-#EXTINF:-1 tvg-chno="245" tvg-id="COMBrasil.br" tvg-logo="https://i.imgur.com/c8ztQnF.png" tvg-country="BR" group-title="Geral",COM Brasil
+#EXTINF:-1 tvg-chno="245" tvg-id="COMBrasil.br" tvg-logo="https://i.imgur.com/c8ztQnF.png" tvg-country="BR" group-title="Geral" x-sources="2",COM Brasil
 https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8
 #EXTINF:-1 tvg-chno="246" tvg-id="ConecTVBrasil.br@SD" tvg-logo="https://i.imgur.com/XN6jjMR.png" tvg-country="BR" group-title="Geral",ConecTV Brasil
 https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
@@ -521,13 +521,13 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169305.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169224.ts
 #EXTINF:-1 tvg-chno="259" tvg-logo="http://32q0d.xyz/images/1ff1de774005f8da13f42943881c655f.png" tvg-country="BR" group-title="Geral",DUCK Tales OS Caçadores DE Aventuras
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169307.ts
-#EXTINF:-1 tvg-chno="260" tvg-id="e.br" tvg-logo="http://3.bp.blogspot.com/-p11362iIZW8/XmP736_KsGI/AAAAAAAACPk/ViHbgXo2BDkd_p85Qs4rWKx-nUei_z5tQCK4BGAYYCw/s400/E.png" tvg-country="BR" group-title="Geral",E!
+#EXTINF:-1 tvg-chno="260" tvg-id="e.br" tvg-logo="http://3.bp.blogspot.com/-p11362iIZW8/XmP736_KsGI/AAAAAAAACPk/ViHbgXo2BDkd_p85Qs4rWKx-nUei_z5tQCK4BGAYYCw/s400/E.png" tvg-country="BR" group-title="Geral" x-sources="2",E!
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8782.ts
-#EXTINF:-1 tvg-chno="261" tvg-id="espn.5.br" tvg-logo="http://i.ibb.co/3d2q3VR/espn5.png" tvg-country="BR" group-title="Geral",ESPN 5
+#EXTINF:-1 tvg-chno="261" tvg-id="espn.5.br" tvg-logo="http://i.ibb.co/3d2q3VR/espn5.png" tvg-country="BR" group-title="Geral" x-sources="6",ESPN 5
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/81594.ts
-#EXTINF:-1 tvg-chno="262" tvg-id="espn.6.br" tvg-logo="http://i.ibb.co/YN9gDMq/espn6.png" tvg-country="BR" group-title="Geral",ESPN 6
+#EXTINF:-1 tvg-chno="262" tvg-id="espn.6.br" tvg-logo="http://i.ibb.co/YN9gDMq/espn6.png" tvg-country="BR" group-title="Geral" x-sources="4",ESPN 6
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/81590.ts
-#EXTINF:-1 tvg-chno="263" tvg-id="espn.2.br" tvg-logo="http://1.bp.blogspot.com/-6WHUXIszhSo/Xk70ThUHf7I/AAAAAAAACEg/SiQTddgay9gyeGmfwBsvm57Fd4glh4wfgCLcBGAsYHQ/s1600/espn.png" tvg-country="BR" group-title="Geral",ESPN ²
+#EXTINF:-1 tvg-chno="263" tvg-id="espn.2.br" tvg-logo="http://1.bp.blogspot.com/-6WHUXIszhSo/Xk70ThUHf7I/AAAAAAAACEg/SiQTddgay9gyeGmfwBsvm57Fd4glh4wfgCLcBGAsYHQ/s1600/espn.png" tvg-country="BR" group-title="Geral" x-sources="7",ESPN ²
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/598918.ts
 #EXTINF:-1 tvg-chno="264" tvg-country="BR" group-title="Geral",Essência Kpop - Espanha
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594827.ts
@@ -541,9 +541,9 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169230.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594780.ts
 #EXTINF:-1 tvg-chno="269" tvg-country="BR" group-title="Geral",FM flashback
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594766.ts
-#EXTINF:-1 tvg-chno="270" tvg-id="food.network.br" tvg-logo="http://2.bp.blogspot.com/-NV7YyPJDcdE/XmP88hrWo6I/AAAAAAAACPw/lIOC5Ros_oA7HQOzAk__lJJb7Gd_aYQMwCK4BGAYYCw/s400/FOOD.png" tvg-country="BR" group-title="Geral",FOOD Network
+#EXTINF:-1 tvg-chno="270" tvg-id="food.network.br" tvg-logo="http://2.bp.blogspot.com/-NV7YyPJDcdE/XmP88hrWo6I/AAAAAAAACPw/lIOC5Ros_oA7HQOzAk__lJJb7Gd_aYQMwCK4BGAYYCw/s400/FOOD.png" tvg-country="BR" group-title="Geral" x-sources="3",FOOD Network
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8811.ts
-#EXTINF:-1 tvg-chno="271" tvg-logo="http://32q0d.xyz/images/1ff1de774005f8da13f42943881c655f.png" tvg-country="BR" group-title="Geral",Formiga Atômica
+#EXTINF:-1 tvg-chno="271" tvg-logo="http://32q0d.xyz/images/1ff1de774005f8da13f42943881c655f.png" tvg-country="BR" group-title="Geral" x-sources="2",Formiga Atômica
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169231.ts
 #EXTINF:-1 tvg-chno="272" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5iHsMMu2hsV2aR_3jsX_nHLrVngc04G4_4Q&s" tvg-country="BR" group-title="Geral",GE TV
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1139277.ts
@@ -563,39 +563,39 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168930.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168931.ts
 #EXTINF:-1 tvg-chno="280" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo Cacoal
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168965.ts
-#EXTINF:-1 tvg-chno="281" tvg-id="tv.centro.america.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo Centro America
+#EXTINF:-1 tvg-chno="281" tvg-id="tv.centro.america.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="3",Globo Centro America
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168966.ts
 #EXTINF:-1 tvg-chno="282" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo Divinópolis
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168969.ts
-#EXTINF:-1 tvg-chno="283" tvg-id="eptv.campinas.e.regiao.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo EPTV Campinas
+#EXTINF:-1 tvg-chno="283" tvg-id="eptv.campinas.e.regiao.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="3",Globo EPTV Campinas
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168970.ts
 #EXTINF:-1 tvg-chno="284" tvg-id="eptv.central.sao.carlos.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo EPTV Central SÃO Carlos SP
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168932.ts
 #EXTINF:-1 tvg-chno="285" tvg-id="eptv.ribeirao.preto.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo EPTV Ribeirão Preto
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168973.ts
-#EXTINF:-1 tvg-chno="286" tvg-id="eptv.sul.de.minas.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo EPTV SUL DE Minas
+#EXTINF:-1 tvg-chno="286" tvg-id="eptv.sul.de.minas.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="2",Globo EPTV SUL DE Minas
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168933.ts
-#EXTINF:-1 tvg-chno="287" tvg-id="tv.integracao.uberlandia.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo Integração Uberlândia
+#EXTINF:-1 tvg-chno="287" tvg-id="tv.integracao.uberlandia.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="3",Globo Integração Uberlândia
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168974.ts
-#EXTINF:-1 tvg-chno="288" tvg-id="tv.inter.cabugi.hd.tv.globo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo Inter Cabugi
+#EXTINF:-1 tvg-chno="288" tvg-id="tv.inter.cabugi.hd.tv.globo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="2",Globo Inter Cabugi
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168975.ts
 #EXTINF:-1 tvg-chno="289" tvg-id="tv.integracao.hd.tv.globo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo Inter TV Coronel Fabriciano
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168979.ts
-#EXTINF:-1 tvg-chno="290" tvg-id="inter.tv.dos.vales.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo Inter TV Governador Valadares
+#EXTINF:-1 tvg-chno="290" tvg-id="inter.tv.dos.vales.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="3",Globo Inter TV Governador Valadares
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168983.ts
-#EXTINF:-1 tvg-chno="291" tvg-id="intertv.grande.minas.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo Inter TV Grande Minas
+#EXTINF:-1 tvg-chno="291" tvg-id="intertv.grande.minas.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="3",Globo Inter TV Grande Minas
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168935.ts
-#EXTINF:-1 tvg-chno="292" tvg-id="globo.minas.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo Minas
+#EXTINF:-1 tvg-chno="292" tvg-id="globo.minas.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="3",Globo Minas
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168938.ts
-#EXTINF:-1 tvg-chno="293" tvg-id="globo.nordeste.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo Nordeste
+#EXTINF:-1 tvg-chno="293" tvg-id="globo.nordeste.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="3",Globo Nordeste
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168941.ts
 #EXTINF:-1 tvg-chno="294" tvg-id="globo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo NOW
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168985.ts
 #EXTINF:-1 tvg-chno="295" tvg-id="nsc.tv.centro.oeste.tv.globo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo NSC Centro Oeste
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168986.ts
-#EXTINF:-1 tvg-chno="296" tvg-id="nsc.tv.florianopolis.tv.globo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo NSC Florianópolis
+#EXTINF:-1 tvg-chno="296" tvg-id="nsc.tv.florianopolis.tv.globo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="3",Globo NSC Florianópolis
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168987.ts
-#EXTINF:-1 tvg-chno="297" tvg-id="nsc.tv.blumenau.tv.globo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo NSC TV Blumenau
+#EXTINF:-1 tvg-chno="297" tvg-id="nsc.tv.blumenau.tv.globo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="2",Globo NSC TV Blumenau
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168990.ts
 #EXTINF:-1 tvg-chno="298" tvg-id="nsc.tv.criciuma.tv.globo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo NSC TV Criciúma
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168993.ts
@@ -603,7 +603,7 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168993.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168994.ts
 #EXTINF:-1 tvg-chno="300" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo RBS Passo Fundo
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168995.ts
-#EXTINF:-1 tvg-chno="301" tvg-id="rbs.tv.santa.cruz.do.sul.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo RBS Santa CRUZ
+#EXTINF:-1 tvg-chno="301" tvg-id="rbs.tv.santa.cruz.do.sul.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="2",Globo RBS Santa CRUZ
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168996.ts
 #EXTINF:-1 tvg-chno="302" tvg-id="rbs.tv.caxias.do.sul.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo RBS TV Caxias DO SUL
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168998.ts
@@ -613,7 +613,7 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168999.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169000.ts
 #EXTINF:-1 tvg-chno="305" tvg-id="rbs.tv.pelotas.tv.globo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo RBS TV Pelotas
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169001.ts
-#EXTINF:-1 tvg-chno="306" tvg-id="rbs.tv.porto.alegre.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo RBS TV Porto Alegre
+#EXTINF:-1 tvg-chno="306" tvg-id="rbs.tv.porto.alegre.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="2",Globo RBS TV Porto Alegre
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169002.ts
 #EXTINF:-1 tvg-chno="307" tvg-id="rbs.tv.santa.maria.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo RBS TV Santa Maria
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169004.ts
@@ -621,13 +621,13 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169004.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169005.ts
 #EXTINF:-1 tvg-chno="309" tvg-id="rbs.tv.uruguaiana.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo RBS TV Uruguaiana
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169006.ts
-#EXTINF:-1 tvg-chno="310" tvg-id="globo.rj.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo RJ
+#EXTINF:-1 tvg-chno="310" tvg-id="globo.rj.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="5",Globo RJ
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168921.ts
-#EXTINF:-1 tvg-chno="311" tvg-id="inter.tv.alto.litoral.globo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo RJ Inter ALTO Litoral
+#EXTINF:-1 tvg-chno="311" tvg-id="inter.tv.alto.litoral.globo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="2",Globo RJ Inter ALTO Litoral
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168922.ts
 #EXTINF:-1 tvg-chno="312" tvg-id="tv.globo.rpc.cascavel.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo RPC Cascavel
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169007.ts
-#EXTINF:-1 tvg-chno="313" tvg-id="globo.rpc.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo RPC Curitiba
+#EXTINF:-1 tvg-chno="313" tvg-id="globo.rpc.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="3",Globo RPC Curitiba
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169008.ts
 #EXTINF:-1 tvg-chno="314" tvg-id="rpc.foz.do.iguacu.hd.tv.globo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo RPC FOZ DO Iguaçu
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169011.ts
@@ -635,41 +635,41 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169011.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169012.ts
 #EXTINF:-1 tvg-chno="316" tvg-id="rpc.londrina.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo RPC Londrina
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169013.ts
-#EXTINF:-1 tvg-chno="317" tvg-id="rpc.maringa.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo RPC Maringá
+#EXTINF:-1 tvg-chno="317" tvg-id="rpc.maringa.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="2",Globo RPC Maringá
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169014.ts
 #EXTINF:-1 tvg-chno="318" tvg-id="rpc.paranavai.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo RPC Paranavaí
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169016.ts
-#EXTINF:-1 tvg-chno="319" tvg-id="rpc.ponta.grossa.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo RPC Ponta Grossa
+#EXTINF:-1 tvg-chno="319" tvg-id="rpc.ponta.grossa.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="3",Globo RPC Ponta Grossa
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169017.ts
-#EXTINF:-1 tvg-chno="320" tvg-id="tv.tem.sao.jose.do.rio.preto.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo SÃO JOSÉ DO RIO Preto
+#EXTINF:-1 tvg-chno="320" tvg-id="tv.tem.sao.jose.do.rio.preto.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="2",Globo SÃO JOSÉ DO RIO Preto
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169020.ts
-#EXTINF:-1 tvg-chno="321" tvg-id="tv.tapajos.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo Tapajós
+#EXTINF:-1 tvg-chno="321" tvg-id="tv.tapajos.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="2",Globo Tapajós
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169022.ts
-#EXTINF:-1 tvg-chno="322" tvg-id="tv.anhanguera.goiania.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Anhanguera Goiânia
+#EXTINF:-1 tvg-chno="322" tvg-id="tv.anhanguera.goiania.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="3",Globo TV Anhanguera Goiânia
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168944.ts
 #EXTINF:-1 tvg-chno="323" tvg-id="tv.anhanguera.tocantins.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Anhanguera Tocantins
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169025.ts
 #EXTINF:-1 tvg-chno="324" tvg-id="tv.asa.branca.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV ASA Branca
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169026.ts
-#EXTINF:-1 tvg-chno="325" tvg-id="globo.tv.bahia.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Bahia
+#EXTINF:-1 tvg-chno="325" tvg-id="globo.tv.bahia.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="5",Globo TV Bahia
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169027.ts
-#EXTINF:-1 tvg-chno="326" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Belém
+#EXTINF:-1 tvg-chno="326" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="2",Globo TV Belém
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168947.ts
-#EXTINF:-1 tvg-chno="327" tvg-id="globo.brasilia.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Brasília
+#EXTINF:-1 tvg-chno="327" tvg-id="globo.brasilia.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="2",Globo TV Brasília
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168949.ts
-#EXTINF:-1 tvg-chno="328" tvg-id="tv.cabo.branco.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV CABO Branco
+#EXTINF:-1 tvg-chno="328" tvg-id="tv.cabo.branco.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="2",Globo TV CABO Branco
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168951.ts
-#EXTINF:-1 tvg-chno="329" tvg-id="tv.mirante.hd.tv.globo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Clube Piauí
+#EXTINF:-1 tvg-chno="329" tvg-id="tv.mirante.hd.tv.globo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="2",Globo TV Clube Piauí
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169030.ts
 #EXTINF:-1 tvg-chno="330" tvg-id="tv.diario.mogi.das.cruzes.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Diário MOGI DAS Cruzes
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169033.ts
 #EXTINF:-1 tvg-chno="331" tvg-id="globo.tv.fronteira.president.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Fronteira Paulista
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169034.ts
-#EXTINF:-1 tvg-chno="332" tvg-id="tv.gazeta.al.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Gazeta Alagoas
+#EXTINF:-1 tvg-chno="332" tvg-id="tv.gazeta.al.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="2",Globo TV Gazeta Alagoas
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168953.ts
 #EXTINF:-1 tvg-chno="333" tvg-id="tv.integracao.araxa.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Integração Araxá
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169037.ts
-#EXTINF:-1 tvg-chno="334" tvg-id="tv.integracao.juiz.de.fora.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Integração JUIZ DE FORA MG
+#EXTINF:-1 tvg-chno="334" tvg-id="tv.integracao.juiz.de.fora.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="3",Globo TV Integração JUIZ DE FORA MG
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169040.ts
 #EXTINF:-1 tvg-chno="335" tvg-id="tv.integracao.uberaba.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Integração Uberaba
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169042.ts
@@ -677,7 +677,7 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169042.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169045.ts
 #EXTINF:-1 tvg-chno="337" tvg-id="tv.jiparana.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Ji-parana
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169046.ts
-#EXTINF:-1 tvg-chno="338" tvg-id="tv.liberal.belem.hd.tv.globo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Liberal Belém
+#EXTINF:-1 tvg-chno="338" tvg-id="tv.liberal.belem.hd.tv.globo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="3",Globo TV Liberal Belém
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168955.ts
 #EXTINF:-1 tvg-chno="339" tvg-id="tv.liberal.castanhalglobo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Liberal Castanhal
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169048.ts
@@ -689,13 +689,13 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169050.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169051.ts
 #EXTINF:-1 tvg-chno="343" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Mirante Balsas
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169052.ts
-#EXTINF:-1 tvg-chno="344" tvg-id="tv.mirante.cocais.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Mirante Cocais
+#EXTINF:-1 tvg-chno="344" tvg-id="tv.mirante.cocais.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="2",Globo TV Mirante Cocais
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169053.ts
 #EXTINF:-1 tvg-chno="345" tvg-id="tv.mirante.imperatriz.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Mirante Imperatriz
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169055.ts
-#EXTINF:-1 tvg-chno="346" tvg-id="tv.mirante.sao.luis.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Mirante SÃO LUIS
+#EXTINF:-1 tvg-chno="346" tvg-id="tv.mirante.sao.luis.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="3",Globo TV Mirante SÃO LUIS
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169056.ts
-#EXTINF:-1 tvg-chno="347" tvg-id="tv.morena.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Morena
+#EXTINF:-1 tvg-chno="347" tvg-id="tv.morena.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="3",Globo TV Morena
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169059.ts
 #EXTINF:-1 tvg-chno="348" tvg-id="tv.morena.corumba.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Morena Corumbá
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169058.ts
@@ -707,11 +707,11 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169063.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169064.ts
 #EXTINF:-1 tvg-chno="352" tvg-id="tv.parintins.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Parintins
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169065.ts
-#EXTINF:-1 tvg-chno="353" tvg-id="tv.globo.recife.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Recife
+#EXTINF:-1 tvg-chno="353" tvg-id="tv.globo.recife.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="2",Globo TV Recife
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169067.ts
-#EXTINF:-1 tvg-chno="354" tvg-id="tv.rio.sul.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV RIO SUL
+#EXTINF:-1 tvg-chno="354" tvg-id="tv.rio.sul.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="3",Globo TV RIO SUL
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169069.ts
-#EXTINF:-1 tvg-chno="355" tvg-id="tv.sergipe.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Sergipe
+#EXTINF:-1 tvg-chno="355" tvg-id="tv.sergipe.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="2",Globo TV Sergipe
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169071.ts
 #EXTINF:-1 tvg-chno="356" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Serra MAR
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169073.ts
@@ -719,23 +719,23 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169073.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169074.ts
 #EXTINF:-1 tvg-chno="358" tvg-id="tv.tem.itapetininga.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV TEM Itapetininga
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169077.ts
-#EXTINF:-1 tvg-chno="359" tvg-id="tv.tem.sorocaba.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV TEM Sorocaba
+#EXTINF:-1 tvg-chno="359" tvg-id="tv.tem.sorocaba.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="2",Globo TV TEM Sorocaba
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2408947.ts
 #EXTINF:-1 tvg-chno="360" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV TEM Taubaté
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169079.ts
 #EXTINF:-1 tvg-chno="361" tvg-id="tv.tribuna.santos.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Tribuna Santos
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169080.ts
-#EXTINF:-1 tvg-chno="362" tvg-id="tv.vanguarda.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Vanguarda SJC
+#EXTINF:-1 tvg-chno="362" tvg-id="tv.vanguarda.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="2",Globo TV Vanguarda SJC
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169082.ts
 #EXTINF:-1 tvg-chno="363" tvg-id="tv.verdes.mares.caririglobo.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Verdes Mares Cariri
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169084.ts
-#EXTINF:-1 tvg-chno="364" tvg-id="tv.verdes.mares.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Verdes Mares CE
+#EXTINF:-1 tvg-chno="364" tvg-id="tv.verdes.mares.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="3",Globo TV Verdes Mares CE
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169085.ts
 #EXTINF:-1 tvg-chno="365" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",Globo TV Vilhena
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169088.ts
 #EXTINF:-1 tvg-chno="366" tvg-id="GloboplayNovelas.br@SD" tvg-logo="https://i.ibb.co/m5TBCDL2/Globoplay-Novelas-1.png" tvg-country="BR" group-title="Geral",Globoplay Novelas
 http://79.127.238.228:14455
-#EXTINF:-1 tvg-chno="367" tvg-id="hbo.family.br" tvg-logo="http://3.bp.blogspot.com/-aGkAuFCyafk/Xk8yLrRrrOI/AAAAAAAACJs/i7YTgH5c8WonAcJEje8dgmN1qTB7LOZKwCK4BGAYYCw/s400/HBO%2BFAMILY.png" tvg-country="BR" group-title="Geral",HBO Family
+#EXTINF:-1 tvg-chno="367" tvg-id="hbo.family.br" tvg-logo="http://3.bp.blogspot.com/-aGkAuFCyafk/Xk8yLrRrrOI/AAAAAAAACJs/i7YTgH5c8WonAcJEje8dgmN1qTB7LOZKwCK4BGAYYCw/s400/HBO%2BFAMILY.png" tvg-country="BR" group-title="Geral" x-sources="6",HBO Family
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/94383.ts
 #EXTINF:-1 tvg-chno="368" tvg-logo="http://32q0d.xyz/images/max.png" tvg-country="BR" group-title="Geral",HBO MAX 01
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2474071.ts
@@ -745,35 +745,35 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2474081.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2474082.ts
 #EXTINF:-1 tvg-chno="371" tvg-logo="http://32q0d.xyz/images/max.png" tvg-country="BR" group-title="Geral",HBO MAX 04
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2474083.ts
-#EXTINF:-1 tvg-chno="372" tvg-id="hbo.mundi.br" tvg-logo="http://1.bp.blogspot.com/-iDOUNw5LOkk/Xk8wvRpCdNI/AAAAAAAACJU/pBSJbJCTe8QU0img-Ad3NJlUVfXGKfapQCK4BGAYYCw/s400/HBO%2BMUND.png" tvg-country="BR" group-title="Geral",HBO Mundi
+#EXTINF:-1 tvg-chno="372" tvg-id="hbo.mundi.br" tvg-logo="http://1.bp.blogspot.com/-iDOUNw5LOkk/Xk8wvRpCdNI/AAAAAAAACJU/pBSJbJCTe8QU0img-Ad3NJlUVfXGKfapQCK4BGAYYCw/s400/HBO%2BMUND.png" tvg-country="BR" group-title="Geral" x-sources="6",HBO Mundi
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/94384.ts
-#EXTINF:-1 tvg-chno="373" tvg-id="hbo.pop.br" tvg-logo="http://3.bp.blogspot.com/-cTWZC_SgeNg/Xk8w0j0Lk6I/AAAAAAAACJc/XYy3GlG6s7MGUPoSHeQ-f0ptS8qA3wmAACK4BGAYYCw/s400/HBO%2BPOP.png" tvg-country="BR" group-title="Geral",HBO POP
+#EXTINF:-1 tvg-chno="373" tvg-id="hbo.pop.br" tvg-logo="http://3.bp.blogspot.com/-cTWZC_SgeNg/Xk8w0j0Lk6I/AAAAAAAACJc/XYy3GlG6s7MGUPoSHeQ-f0ptS8qA3wmAACK4BGAYYCw/s400/HBO%2BPOP.png" tvg-country="BR" group-title="Geral" x-sources="6",HBO POP
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/94386.ts
-#EXTINF:-1 tvg-chno="374" tvg-id="hbo.signature.br" tvg-logo="http://3.bp.blogspot.com/-PPCtBFK9aH8/Xk8zIlyv2MI/AAAAAAAACJ4/f43e7e26c3252b5e24bbc9ca4fd4f13ddda888fddf3e0d8a19f5b45cf940aee1/s400/HBO%2BSIGNATURE.png" tvg-country="BR" group-title="Geral",HBO Signature
+#EXTINF:-1 tvg-chno="374" tvg-id="hbo.signature.br" tvg-logo="http://3.bp.blogspot.com/-PPCtBFK9aH8/Xk8zIlyv2MI/AAAAAAAACJ4/f43e7e26c3252b5e24bbc9ca4fd4f13ddda888fddf3e0d8a19f5b45cf940aee1/s400/HBO%2BSIGNATURE.png" tvg-country="BR" group-title="Geral" x-sources="6",HBO Signature
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/94387.ts
-#EXTINF:-1 tvg-chno="375" tvg-id="hbo.xtreme.br" tvg-logo="http://3.bp.blogspot.com/-wpkT1kBB508/XmQfxsbum-I/AAAAAAAACTI/CWh7uRsUWmsEWbF8du8SchSJrkHM3-EAwCK4BGAYYCw/s400/HBO%2BXTRE.png" tvg-country="BR" group-title="Geral",HBO Xtreme
+#EXTINF:-1 tvg-chno="375" tvg-id="hbo.xtreme.br" tvg-logo="http://3.bp.blogspot.com/-wpkT1kBB508/XmQfxsbum-I/AAAAAAAACTI/CWh7uRsUWmsEWbF8du8SchSJrkHM3-EAwCK4BGAYYCw/s400/HBO%2BXTRE.png" tvg-country="BR" group-title="Geral" x-sources="4",HBO Xtreme
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/13536.ts
-#EXTINF:-1 tvg-chno="376" tvg-id="hgtv.br" tvg-logo="http://topxz.live/logos/Documentarios/HGTV.png" tvg-country="BR" group-title="Geral",HGTV
+#EXTINF:-1 tvg-chno="376" tvg-id="hgtv.br" tvg-logo="http://topxz.live/logos/Documentarios/HGTV.png" tvg-country="BR" group-title="Geral" x-sources="3",HGTV
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/304506.ts
 #EXTINF:-1 tvg-chno="377" tvg-country="BR" group-title="Geral",Ju samba show RJ
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594823.ts
 #EXTINF:-1 tvg-chno="378" tvg-id="Lke.br@SD" tvg-logo="https://i.imgur.com/chHsCzB.png" tvg-country="BR" group-title="Geral",L!ke
 https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
-#EXTINF:-1 tvg-chno="379" tvg-id="lifetime.br" tvg-logo="http://1.bp.blogspot.com/-wgZfmWOMWuY/XmQAYXiZ9JI/AAAAAAAACQU/Lb4tELo4R5Iv65QlzWta3f6sBcq4eg7GwCK4BGAYYCw/s400/LIFETIME.png" tvg-country="BR" group-title="Geral",Lifetime
+#EXTINF:-1 tvg-chno="379" tvg-id="lifetime.br" tvg-logo="http://1.bp.blogspot.com/-wgZfmWOMWuY/XmQAYXiZ9JI/AAAAAAAACQU/Lb4tELo4R5Iv65QlzWta3f6sBcq4eg7GwCK4BGAYYCw/s400/LIFETIME.png" tvg-country="BR" group-title="Geral" x-sources="3",Lifetime
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8944.ts
-#EXTINF:-1 tvg-chno="380" tvg-id="megapix.br" tvg-logo="http://1.bp.blogspot.com/-KYJNJ8ofZhQ/Xk70bsae15I/AAAAAAAACF4/bu4pFKpyK3I802HKsQJEP4f8S7_KLRUXgCLcBGAsYHQ/s1600/megapix.png" tvg-country="BR" group-title="Geral",Megapix
+#EXTINF:-1 tvg-chno="380" tvg-id="megapix.br" tvg-logo="http://1.bp.blogspot.com/-KYJNJ8ofZhQ/Xk70bsae15I/AAAAAAAACF4/bu4pFKpyK3I802HKsQJEP4f8S7_KLRUXgCLcBGAsYHQ/s1600/megapix.png" tvg-country="BR" group-title="Geral" x-sources="6",Megapix
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/107982.ts
 #EXTINF:-1 tvg-chno="381" tvg-country="BR" group-title="Geral",Micareta FM RJ
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594824.ts
-#EXTINF:-1 tvg-chno="382" tvg-id="modo.viagem.br" tvg-logo="http://lh3.googleusercontent.com/-156xqW-BlXM/YB2LVcPyC2I/AAAAAAAAJ8g/A3bYkrKjqi09DknAXLGchXNkyH-SmMmSACLcBGAsYHQ/Mais%2BGlobosat.png" tvg-country="BR" group-title="Geral",MODO Viagem
+#EXTINF:-1 tvg-chno="382" tvg-id="modo.viagem.br" tvg-logo="http://lh3.googleusercontent.com/-156xqW-BlXM/YB2LVcPyC2I/AAAAAAAAJ8g/A3bYkrKjqi09DknAXLGchXNkyH-SmMmSACLcBGAsYHQ/Mais%2BGlobosat.png" tvg-country="BR" group-title="Geral" x-sources="2",MODO Viagem
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8883.ts
 #EXTINF:-1 tvg-chno="383" tvg-country="BR" group-title="Geral",Nativa FM cuiaba
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594769.ts
-#EXTINF:-1 tvg-chno="384" tvg-id="globoplay.novelas.br" tvg-logo="https://gkpb.com.br/wp-content/uploads/2025/05/globoplay-novelas-gkpb.jpg" tvg-country="BR" group-title="Geral",Novelas Globoplay
+#EXTINF:-1 tvg-chno="384" tvg-id="globoplay.novelas.br" tvg-logo="https://gkpb.com.br/wp-content/uploads/2025/05/globoplay-novelas-gkpb.jpg" tvg-country="BR" group-title="Geral" x-sources="7",Novelas Globoplay
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/107983.ts
 #EXTINF:-1 tvg-chno="385" tvg-id="ODiaTV.br@SD" tvg-logo="https://i.imgur.com/1LUbAVP.png" tvg-country="BR" group-title="Geral",O Dia TV
 https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
-#EXTINF:-1 tvg-chno="386" tvg-id="off.br" tvg-logo="http://4.bp.blogspot.com/-ymMQqU8o9w4/XmQF4ZEEykI/AAAAAAAACRE/twbhOl3niJIoKhnYFk_-al4ULYFLKqiAgCK4BGAYYCw/s400/OFF.png" tvg-country="BR" group-title="Geral",OFF
+#EXTINF:-1 tvg-chno="386" tvg-id="off.br" tvg-logo="http://4.bp.blogspot.com/-ymMQqU8o9w4/XmQF4ZEEykI/AAAAAAAACRE/twbhOl3niJIoKhnYFk_-al4ULYFLKqiAgCK4BGAYYCw/s400/OFF.png" tvg-country="BR" group-title="Geral" x-sources="3",OFF
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8996.ts
 #EXTINF:-1 tvg-chno="387" tvg-logo="http://32q0d.xyz/images/1ff1de774005f8da13f42943881c655f.png" tvg-country="BR" group-title="Geral",Patrulha Canina
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169247.ts
@@ -781,45 +781,45 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169247.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169248.ts
 #EXTINF:-1 tvg-chno="389" tvg-id="playboy.br" tvg-logo="http://i.ibb.co/6RZ0RWY/playboytv.png" tvg-country="BR" group-title="Geral",PLAY BOY
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/9446.ts
-#EXTINF:-1 tvg-chno="390" tvg-id="premiere.2.br" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-country="BR" group-title="Geral",Premiere 2
+#EXTINF:-1 tvg-chno="390" tvg-id="premiere.2.br" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-country="BR" group-title="Geral" x-sources="8",Premiere 2
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/81582.ts
-#EXTINF:-1 tvg-chno="391" tvg-id="premiere.3.br" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-country="BR" group-title="Geral",Premiere 3 ¹
+#EXTINF:-1 tvg-chno="391" tvg-id="premiere.3.br" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-country="BR" group-title="Geral" x-sources="8",Premiere 3 ¹
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/69030.ts
-#EXTINF:-1 tvg-chno="392" tvg-id="premiere.4.br" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-country="BR" group-title="Geral",Premiere 4
+#EXTINF:-1 tvg-chno="392" tvg-id="premiere.4.br" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-country="BR" group-title="Geral" x-sources="9",Premiere 4
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/81616.ts
-#EXTINF:-1 tvg-chno="393" tvg-id="premiere.5.br" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-country="BR" group-title="Geral",Premiere 5
+#EXTINF:-1 tvg-chno="393" tvg-id="premiere.5.br" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-country="BR" group-title="Geral" x-sources="7",Premiere 5
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/108301.ts
-#EXTINF:-1 tvg-chno="394" tvg-id="premiere.6.br" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-country="BR" group-title="Geral",Premiere 6
+#EXTINF:-1 tvg-chno="394" tvg-id="premiere.6.br" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-country="BR" group-title="Geral" x-sources="5",Premiere 6
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/82753.ts
-#EXTINF:-1 tvg-chno="395" tvg-id="premiere.7.br" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-country="BR" group-title="Geral",Premiere 7
+#EXTINF:-1 tvg-chno="395" tvg-id="premiere.7.br" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-country="BR" group-title="Geral" x-sources="5",Premiere 7
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/108313.ts
-#EXTINF:-1 tvg-chno="396" tvg-id="premiere.clubes.br" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-country="BR" group-title="Geral",Premiere Clubes
+#EXTINF:-1 tvg-chno="396" tvg-id="premiere.clubes.br" tvg-logo="http://1.bp.blogspot.com/-9NsHz_itoFc/Xk70dxuLv7I/AAAAAAAACGQ/wCExIoJZ8xgbleziCR-Guhr-AkuLgFhVQCLcBGAsYHQ/s1600/premiere_2.png" tvg-country="BR" group-title="Geral" x-sources="10",Premiere Clubes
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/9037.ts
-#EXTINF:-1 tvg-chno="397" tvg-id="prime.video.br" tvg-logo="http://topxz.live/logos/PPV/PrimeVideo.png" tvg-country="BR" group-title="Geral",Prime Video 02
+#EXTINF:-1 tvg-chno="397" tvg-id="prime.video.br" tvg-logo="http://topxz.live/logos/PPV/PrimeVideo.png" tvg-country="BR" group-title="Geral" x-sources="7",Prime Video 02
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/121180.ts
 #EXTINF:-1 tvg-chno="398" tvg-id="PrimerTV.br@SD" tvg-logo="https://i.imgur.com/PMptSP3.png" tvg-country="BR" group-title="Geral",Primer TV
 http://200.194.238.229:8383/live/primer/playlist.m3u8
 #EXTINF:-1 tvg-chno="399" tvg-id="RBATV.br@SD" tvg-logo="https://i.imgur.com/ZWFxlU1.png" tvg-country="BR" group-title="Geral",Rbatv
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
-#EXTINF:-1 tvg-chno="400" tvg-id="record.tv.bahia.br" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-country="BR" group-title="Geral",Record Bahia
+#EXTINF:-1 tvg-chno="400" tvg-id="record.tv.bahia.br" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-country="BR" group-title="Geral" x-sources="2",Record Bahia
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/291650.ts
 #EXTINF:-1 tvg-chno="401" tvg-id="record.tv.belem.br" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-country="BR" group-title="Geral",Record Belem
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/241952.ts
 #EXTINF:-1 tvg-chno="402" tvg-id="record.brasilia.br" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-country="BR" group-title="Geral",Record Brasilia
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/12988.ts
-#EXTINF:-1 tvg-chno="403" tvg-id="record.tv.goias.br" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-country="BR" group-title="Geral",Record Goias
+#EXTINF:-1 tvg-chno="403" tvg-id="record.tv.goias.br" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-country="BR" group-title="Geral" x-sources="2",Record Goias
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/106096.ts
-#EXTINF:-1 tvg-chno="404" tvg-id="record.tv.minas.br" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-country="BR" group-title="Geral",Record Minas
+#EXTINF:-1 tvg-chno="404" tvg-id="record.tv.minas.br" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-country="BR" group-title="Geral" x-sources="3",Record Minas
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/9054.ts
-#EXTINF:-1 tvg-chno="405" tvg-id="record.rio.br" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-country="BR" group-title="Geral",Record RJ
+#EXTINF:-1 tvg-chno="405" tvg-id="record.rio.br" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-country="BR" group-title="Geral" x-sources="3",Record RJ
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/106095.ts
-#EXTINF:-1 tvg-chno="406" tvg-id="record.rs.br" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-country="BR" group-title="Geral",Record RS
+#EXTINF:-1 tvg-chno="406" tvg-id="record.rs.br" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-country="BR" group-title="Geral" x-sources="3",Record RS
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/160052.ts
-#EXTINF:-1 tvg-chno="407" tvg-id="record.news.sc.br" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-country="BR" group-title="Geral",Record Santa Catarina
+#EXTINF:-1 tvg-chno="407" tvg-id="record.news.sc.br" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-country="BR" group-title="Geral" x-sources="2",Record Santa Catarina
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/241179.ts
 #EXTINF:-1 tvg-chno="408" tvg-id="record.tv.cabralia.br" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-country="BR" group-title="Geral",Record Santa Catarina HD¹
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/291660.ts
-#EXTINF:-1 tvg-chno="409" tvg-id="record.br" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-country="BR" group-title="Geral",Record SP
+#EXTINF:-1 tvg-chno="409" tvg-id="record.br" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-country="BR" group-title="Geral" x-sources="6",Record SP
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/82755.ts
 #EXTINF:-1 tvg-chno="410" tvg-id="tv.tropical.hd.record.br" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" tvg-country="BR" group-title="Geral",Record Tropical
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/225833.ts
@@ -829,7 +829,7 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/93892.ts
 http://200.77.176.130:8000/udp/224.0.0.4:49152
 #EXTINF:-1 tvg-chno="413" tvg-id="RecordTVSaoPaulo.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png" tvg-country="BR" group-title="Geral",RecordTV Sao Paulo
 https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
-#EXTINF:-1 tvg-chno="414" tvg-id="RedeBrasil.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/Marca_rede_brasil_rgb-color.png" tvg-country="BR" group-title="Geral",Rede Brasil
+#EXTINF:-1 tvg-chno="414" tvg-id="RedeBrasil.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/Marca_rede_brasil_rgb-color.png" tvg-country="BR" group-title="Geral" x-sources="2",Rede Brasil
 https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8
 #EXTINF:-1 tvg-chno="415" tvg-id="RedeFamilia.br@SD" tvg-logo="https://i.imgur.com/7KVFCrQ.png" tvg-country="BR" group-title="Geral",Rede Familia
 http://186.219.52.187/rede_familia/index.m3u8
@@ -837,7 +837,7 @@ http://186.219.52.187/rede_familia/index.m3u8
 https://maystreaming.cloudecast.com/redemeio/index.m3u8
 #EXTINF:-1 tvg-chno="417" tvg-id="RedeSPTV.br@SD" tvg-logo="https://i.imgur.com/kh3LGAP.png" tvg-country="BR" group-title="Geral",Rede SPTV
 https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
-#EXTINF:-1 tvg-chno="418" tvg-id="RedeTV.br@SD" tvg-logo="https://i.imgur.com/ZJgD38F.png" tvg-country="BR" group-title="Geral",Rede TV!
+#EXTINF:-1 tvg-chno="418" tvg-id="RedeTV.br@SD" tvg-logo="https://i.imgur.com/ZJgD38F.png" tvg-country="BR" group-title="Geral" x-sources="5",Rede TV!
 http://170.83.16.50/REDE_TV/index.m3u8
 #EXTINF:-1 tvg-chno="419" tvg-id="RedeTVMais.br@SD" tvg-logo="https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png" tvg-country="BR" group-title="Geral",Rede TV! Mais
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
@@ -857,7 +857,7 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594768.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594712.ts
 #EXTINF:-1 tvg-chno="427" tvg-country="BR" group-title="Geral",Rádio central da mídia
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594785.ts
-#EXTINF:-1 tvg-chno="428" tvg-id="rede.clube.br" tvg-country="BR" group-title="Geral",Rádio Clube
+#EXTINF:-1 tvg-chno="428" tvg-id="rede.clube.br" tvg-country="BR" group-title="Geral" x-sources="3",Rádio Clube
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594790.ts
 #EXTINF:-1 tvg-chno="429" tvg-country="BR" group-title="Geral",Rádio Conquista SP
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594707.ts
@@ -901,11 +901,11 @@ https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/108770.ts
 #EXTINF:-1 tvg-chno="449" tvg-id="SBTInterior.br@SD" tvg-logo="https://i.imgur.com/IkZfa4j.png" tvg-country="BR" group-title="Geral",SBT Interior
 https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
-#EXTINF:-1 tvg-chno="450" tvg-id="tv.jangadeiro.br" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" tvg-country="BR" group-title="Geral",SBT Jangadeiro
+#EXTINF:-1 tvg-chno="450" tvg-id="tv.jangadeiro.br" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" tvg-country="BR" group-title="Geral" x-sources="2",SBT Jangadeiro
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/595274.ts
 #EXTINF:-1 tvg-chno="451" tvg-id="sbt.piaui.br" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" tvg-country="BR" group-title="Geral",SBT Piaui
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/131432.ts
-#EXTINF:-1 tvg-chno="452" tvg-id="sbt.rio.br" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" tvg-country="BR" group-title="Geral",SBT RJ
+#EXTINF:-1 tvg-chno="452" tvg-id="sbt.rio.br" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" tvg-country="BR" group-title="Geral" x-sources="2",SBT RJ
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/131563.ts
 #EXTINF:-1 tvg-chno="453" tvg-id="sbt.rs.br" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" tvg-country="BR" group-title="Geral",SBT RS
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/91907.ts
@@ -913,13 +913,13 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/91907.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1134352.ts
 #EXTINF:-1 tvg-chno="455" tvg-id="SICTV.br@SD" tvg-logo="https://i.imgur.com/mHxQyB2.png" tvg-country="BR" group-title="Geral",SIC TV
 https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
-#EXTINF:-1 tvg-chno="456" tvg-id="sony.br" tvg-logo="http://1.bp.blogspot.com/-7mzrwenGEL0/XmQY1Lhuh0I/AAAAAAAACSM/KO7bzqORN4MkRz4IYz5nmmvsvpMa7AWEQCK4BGAYYCw/s400/SONY.png" tvg-country="BR" group-title="Geral",SONY
+#EXTINF:-1 tvg-chno="456" tvg-id="sony.br" tvg-logo="http://1.bp.blogspot.com/-7mzrwenGEL0/XmQY1Lhuh0I/AAAAAAAACSM/KO7bzqORN4MkRz4IYz5nmmvsvpMa7AWEQCK4BGAYYCw/s400/SONY.png" tvg-country="BR" group-title="Geral" x-sources="6",SONY
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/108180.ts
 #EXTINF:-1 tvg-chno="457" tvg-id="SOUTV.br@SD" tvg-logo="https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png" tvg-country="BR" group-title="Geral",SOU TV
 https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
-#EXTINF:-1 tvg-chno="458" tvg-id="space.br" tvg-logo="http://1.bp.blogspot.com/-YBl9_nxYYEg/Xk70g8w-e4I/AAAAAAAACGw/Dka4nvxveQomHzF23ECe1TTjbLrHmV7HQCLcBGAsYHQ/s1600/space.png" tvg-country="BR" group-title="Geral",Space
+#EXTINF:-1 tvg-chno="458" tvg-id="space.br" tvg-logo="http://1.bp.blogspot.com/-YBl9_nxYYEg/Xk70g8w-e4I/AAAAAAAACGw/Dka4nvxveQomHzF23ECe1TTjbLrHmV7HQCLcBGAsYHQ/s1600/space.png" tvg-country="BR" group-title="Geral" x-sources="7",Space
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/108181.ts
-#EXTINF:-1 tvg-chno="459" tvg-id="studio.universal.br" tvg-logo="http://1.bp.blogspot.com/-HwBnoP0mT_M/XmQbJQxtOmI/AAAAAAAACSY/iYDILTxas0AX_cw4uES3H3Pqb9S7aIGPgCK4BGAYYCw/s400/STUDIO.png" tvg-country="BR" group-title="Geral",Studio Universal
+#EXTINF:-1 tvg-chno="459" tvg-id="studio.universal.br" tvg-logo="http://1.bp.blogspot.com/-HwBnoP0mT_M/XmQbJQxtOmI/AAAAAAAACSY/iYDILTxas0AX_cw4uES3H3Pqb9S7aIGPgCK4BGAYYCw/s400/STUDIO.png" tvg-country="BR" group-title="Geral" x-sources="5",Studio Universal
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/108183.ts
 #EXTINF:-1 tvg-chno="460" tvg-id="StudioUniversalLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" tvg-country="BR" group-title="Geral",Studio Universal Latin America Brazil
 http://187.102.210.46/universo/index.m3u8
@@ -931,11 +931,11 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/9124.ts
 https://cdn-1.netplaygo.com.br/TCM/playlist.m3u8
 #EXTINF:-1 tvg-chno="464" tvg-id="TELE6.bo@SD" tvg-logo="https://i.imgur.com/p7tt72X.png" tvg-country="BR" group-title="Geral",TELE 6
 https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8
-#EXTINF:-1 tvg-chno="465" tvg-id="tnt.br" tvg-logo="http://topxz.live/logos/Filmes_Series/TNT.png" tvg-country="BR" group-title="Geral",TNT
+#EXTINF:-1 tvg-chno="465" tvg-id="tnt.br" tvg-logo="http://topxz.live/logos/Filmes_Series/TNT.png" tvg-country="BR" group-title="Geral" x-sources="6",TNT
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594019.ts
-#EXTINF:-1 tvg-chno="466" tvg-id="tnt.novelas.br" tvg-logo="http://i.postimg.cc/XYqXKpyb/tntnovelas.png" tvg-country="BR" group-title="Geral",TNT Novelas .265
+#EXTINF:-1 tvg-chno="466" tvg-id="tnt.novelas.br" tvg-logo="http://i.postimg.cc/XYqXKpyb/tntnovelas.png" tvg-country="BR" group-title="Geral" x-sources="4",TNT Novelas .265
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/275102.ts
-#EXTINF:-1 tvg-chno="467" tvg-id="tooncast.br" tvg-logo="http://1.bp.blogspot.com/-X81PcYk1Bh4/Xk70kb6xZLI/AAAAAAAACHU/qwKEZ7lIBq0D1CVFISjLunD5_BSKoui1gCLcBGAsYHQ/s1600/tooncast.png" tvg-country="BR" group-title="Geral",Toonscast
+#EXTINF:-1 tvg-chno="467" tvg-id="tooncast.br" tvg-logo="http://1.bp.blogspot.com/-X81PcYk1Bh4/Xk70kb6xZLI/AAAAAAAACHU/qwKEZ7lIBq0D1CVFISjLunD5_BSKoui1gCLcBGAsYHQ/s1600/tooncast.png" tvg-country="BR" group-title="Geral" x-sources="3",Toonscast
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/125444.ts
 #EXTINF:-1 tvg-chno="468" tvg-id="TVACritica.br@SD" tvg-logo="https://i.imgur.com/j51rBro.png" tvg-country="BR" group-title="Geral",TV A Critica
 https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
@@ -945,14 +945,14 @@ https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8
 #EXTINF:-1 tvg-chno="471" tvg-id="TVAlternativa.br@SD" tvg-logo="https://i.imgur.com/wM9xXhc.png" tvg-country="BR" group-title="Geral",TV Alternativa
 https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
-#EXTINF:-1 tvg-chno="472" tvg-id="tv.aparecida.br" tvg-logo="http://upload.wikimedia.org/wikipedia/pt/1/1e/Logotipo_da_TV_Aparecida.png" tvg-country="BR" group-title="Geral",TV Aparecida
+#EXTINF:-1 tvg-chno="472" tvg-id="tv.aparecida.br" tvg-logo="http://upload.wikimedia.org/wikipedia/pt/1/1e/Logotipo_da_TV_Aparecida.png" tvg-country="BR" group-title="Geral" x-sources="4",TV Aparecida
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/66680.ts
 #EXTINF:-1 tvg-chno="473" tvg-id="TVArapuan.br@SD" tvg-logo="https://i.imgur.com/3395A2h.png" tvg-country="BR" group-title="Geral",TV Arapuan
 https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 #EXTINF:-1 tvg-chno="474" tvg-id="TVBahia.br@HD" tvg-logo="https://i.imgur.com/sJOrvHg.png" tvg-country="BR" group-title="Geral",TV Bahia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
-#EXTINF:-1 tvg-chno="475" tvg-id="tv.brasil.br" tvg-logo="http://4.bp.blogspot.com/-b8D2NrA1s2c/XuaMBfQ2_DI/AAAAAAAAGTo/0RWS41wGtLUS_PQON9oJkv55C7h5SEHtwCK4BGAYYCw/s1600/TV%2BBRASIL.png" tvg-country="BR" group-title="Geral",TV Brasil
+#EXTINF:-1 tvg-chno="475" tvg-id="tv.brasil.br" tvg-logo="http://4.bp.blogspot.com/-b8D2NrA1s2c/XuaMBfQ2_DI/AAAAAAAAGTo/0RWS41wGtLUS_PQON9oJkv55C7h5SEHtwCK4BGAYYCw/s1600/TV%2BBRASIL.png" tvg-country="BR" group-title="Geral" x-sources="3",TV Brasil
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/43030.ts
 #EXTINF:-1 tvg-chno="476" tvg-id="TVBRICSPortuguese.br@SD" tvg-logo="https://i.imgur.com/vLpm8tN.png" tvg-country="BR" group-title="Geral",TV BRICS Portuguese
 https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
@@ -967,17 +967,17 @@ https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.
 https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
 #EXTINF:-1 tvg-chno="481" tvg-id="TVComunitaria.br@SD" tvg-logo="https://i.imgur.com/uxefHY3.png" tvg-country="BR" group-title="Geral",TV Comunitaria
 https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
-#EXTINF:-1 tvg-chno="482" tvg-id="TVCultura.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/82/Cultura_logo_2013.svg" tvg-country="BR" group-title="Geral",TV Cultura
+#EXTINF:-1 tvg-chno="482" tvg-id="TVCultura.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/82/Cultura_logo_2013.svg" tvg-country="BR" group-title="Geral" x-sources="2",TV Cultura
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 #EXTINF:-1 tvg-chno="483" tvg-id="TVDifusao.br@SD" tvg-logo="https://storage.googleapis.com/soultv-prod-media/media/brand/LOGO_TV_DIFUS%C3%83O_100x100px_doiivZN.png" tvg-country="BR" group-title="Geral",TV Difusao
 https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="484" tvg-id="tv.diario.br" tvg-logo="http://1.bp.blogspot.com/-RGr0_SiSzdI/YBxY80ZGhOI/AAAAAAAAJzk/JsdvNJY2kfcGvnNXF6zLKfNOAl-NYO8GQCLcBGAsYHQ/s0/TV%2BDIARIO.png" tvg-country="BR" group-title="Geral",TV Diário
+#EXTINF:-1 tvg-chno="484" tvg-id="tv.diario.br" tvg-logo="http://1.bp.blogspot.com/-RGr0_SiSzdI/YBxY80ZGhOI/AAAAAAAAJzk/JsdvNJY2kfcGvnNXF6zLKfNOAl-NYO8GQCLcBGAsYHQ/s0/TV%2BDIARIO.png" tvg-country="BR" group-title="Geral" x-sources="2",TV Diário
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/69243.ts
 #EXTINF:-1 tvg-chno="485" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",TV Diário Fortaleza
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169089.ts
-#EXTINF:-1 tvg-chno="486" tvg-id="TVGazeta.br@SD" tvg-logo="https://i.imgur.com/0sksWse.png" tvg-country="BR" group-title="Geral",TV Gazeta
+#EXTINF:-1 tvg-chno="486" tvg-id="TVGazeta.br@SD" tvg-logo="https://i.imgur.com/0sksWse.png" tvg-country="BR" group-title="Geral" x-sources="2",TV Gazeta
 http://186.219.52.187/gazeta/index.m3u8
-#EXTINF:-1 tvg-chno="487" tvg-id="tv.gazeta.es.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",TV Gazeta Vitória
+#EXTINF:-1 tvg-chno="487" tvg-id="tv.gazeta.es.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="3",TV Gazeta Vitória
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168959.ts
 #EXTINF:-1 tvg-chno="488" tvg-id="TVGloboBrasilia.br@SD" tvg-country="BR" group-title="Geral",TV Globo Brasilia
 http://79.127.238.228:14173
@@ -985,7 +985,7 @@ http://79.127.238.228:14173
 #EXTVLCOPT:http-referrer=https://tvguarapari.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8
-#EXTINF:-1 tvg-chno="490" tvg-id="TVJustica.br@SD" tvg-logo="https://i.imgur.com/rOQKiMO.png" tvg-country="BR" group-title="Geral",TV Justica
+#EXTINF:-1 tvg-chno="490" tvg-id="TVJustica.br@SD" tvg-logo="https://i.imgur.com/rOQKiMO.png" tvg-country="BR" group-title="Geral" x-sources="2",TV Justica
 http://170.83.16.50/TV_JUSTICA/index.m3u8
 #EXTINF:-1 tvg-chno="491" tvg-id="TVMaisMarica.br@SD" tvg-logo="https://i.imgur.com/lgCRX7q.png" tvg-country="BR" group-title="Geral",TV Mais Marica
 https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
@@ -995,13 +995,13 @@ https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8
 https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8
 #EXTINF:-1 tvg-chno="494" tvg-id="TVPetropolis.br@SD" tvg-logo="https://web2.petropolis.rj.gov.br/imc/film-commission/uploads/profissional/perfil/785b645d9c574b4d88504a85dbd6ef37.png" tvg-country="BR" group-title="Geral",TV Petropolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
-#EXTINF:-1 tvg-chno="495" tvg-id="tv.ra.tim.bum.br" tvg-logo="http://upload.wikimedia.org/wikipedia/commons/d/de/TV_R%C3%A1-Tim-Bum.png" tvg-country="BR" group-title="Geral",TV RA TIM BUM
+#EXTINF:-1 tvg-chno="495" tvg-id="tv.ra.tim.bum.br" tvg-logo="http://upload.wikimedia.org/wikipedia/commons/d/de/TV_R%C3%A1-Tim-Bum.png" tvg-country="BR" group-title="Geral" x-sources="2",TV RA TIM BUM
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/9193.ts
 #EXTINF:-1 tvg-chno="496" tvg-id="TVSaoRaimundo.br@SD" tvg-logo="https://i.imgur.com/f34CQIG.png" tvg-country="BR" group-title="Geral",TV Sao Raimundo
 https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
-#EXTINF:-1 tvg-chno="497" tvg-id="TVSenado.br@SD" tvg-logo="https://i.imgur.com/duy6waL.png" tvg-country="BR" group-title="Geral",TV Senado
+#EXTINF:-1 tvg-chno="497" tvg-id="TVSenado.br@SD" tvg-logo="https://i.imgur.com/duy6waL.png" tvg-country="BR" group-title="Geral" x-sources="2",TV Senado
 http://170.83.16.50/TV_SENADO/index.m3u8
-#EXTINF:-1 tvg-chno="498" tvg-id="tv.tem.bauru.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral",TV TEM Bauru
+#EXTINF:-1 tvg-chno="498" tvg-id="tv.tem.bauru.br" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" tvg-country="BR" group-title="Geral" x-sources="3",TV TEM Bauru
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169092.ts
 #EXTINF:-1 tvg-chno="499" tvg-id="TVVilaReal.br@SD" tvg-logo="https://i.imgur.com/Z1uWe7g.png" tvg-country="BR" group-title="Geral",TV Vila Real
 https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
@@ -1021,13 +1021,13 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2403506.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2403507.ts
 #EXTINF:-1 tvg-chno="507" tvg-logo="http://32q0d.xyz/images/1ff1de774005f8da13f42943881c655f.png" tvg-country="BR" group-title="Geral",UM Maluco NO Pedaço
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169252.ts
-#EXTINF:-1 tvg-chno="508" tvg-id="universal.br" tvg-logo="http://1.bp.blogspot.com/-cl-zcjepRcU/Xk70nmSkZsI/AAAAAAAACH4/ROQDJ7TdojcAxCW6SVf9B1AoxlaV8KYfgCLcBGAsYHQ/s1600/universaltv.png" tvg-country="BR" group-title="Geral",Universal Channel
+#EXTINF:-1 tvg-chno="508" tvg-id="universal.br" tvg-logo="http://1.bp.blogspot.com/-cl-zcjepRcU/Xk70nmSkZsI/AAAAAAAACH4/ROQDJ7TdojcAxCW6SVf9B1AoxlaV8KYfgCLcBGAsYHQ/s1600/universaltv.png" tvg-country="BR" group-title="Geral" x-sources="6",Universal Channel
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/108185.ts
 #EXTINF:-1 tvg-chno="509" tvg-id="venus.br" tvg-logo="http://i.ibb.co/25z1RtT/venus.png" tvg-country="BR" group-title="Geral",Venus
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/9447.ts
-#EXTINF:-1 tvg-chno="510" tvg-id="warner.br" tvg-logo="http://1.bp.blogspot.com/-op011tmRIXQ/Xk70oGwc0-I/AAAAAAAACH8/Pf3FY0ON8Ic7PXZDKBtbiGbLJU4imuV4wCLcBGAsYHQ/s1600/warnerchannel.png" tvg-country="BR" group-title="Geral",Warner
+#EXTINF:-1 tvg-chno="510" tvg-id="warner.br" tvg-logo="http://1.bp.blogspot.com/-op011tmRIXQ/Xk70oGwc0-I/AAAAAAAACH8/Pf3FY0ON8Ic7PXZDKBtbiGbLJU4imuV4wCLcBGAsYHQ/s1600/warnerchannel.png" tvg-country="BR" group-title="Geral" x-sources="6",Warner
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/107981.ts
-#EXTINF:-1 tvg-chno="511" tvg-id="WooHoo.br@SD" tvg-logo="https://i.imgur.com/me622pa.png" tvg-country="BR" group-title="Geral",WooHoo
+#EXTINF:-1 tvg-chno="511" tvg-id="WooHoo.br@SD" tvg-logo="https://i.imgur.com/me622pa.png" tvg-country="BR" group-title="Geral" x-sources="3",WooHoo
 http://170.83.16.50/WOOHOO/index.m3u8
 #EXTINF:-1 tvg-chno="512" tvg-logo="http://gstaticontent.com/images/bab6708d1f47b31e7e844e8bfa0e64aa.jpg" tvg-country="BR" group-title="Geral",XXX: Bang U
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2410435.ts
