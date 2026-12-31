@@ -120,7 +120,7 @@ jobs:
 
       # 📘 index.json: o "sumário" com a data da versão e os arquivos gerados. O app lê ao abrir para saber se há novidade.
       - name: Index for the app (what to load at startup)
-        if: ${{ !cancelled() && steps.lock.outcome == 'success' && steps.channels.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.channels.outcome == 'success' }}
         run: python tools/greedy_refresh.py --index-only playlists
 
       # 📘 Grava (commit) a pasta playlists/ no repositório como "greedy-bot". Se nada mudou, não faz commit.
@@ -128,7 +128,7 @@ jobs:
       - name: Commit
         # v2.3: grava o que ficou pronto mesmo se um passo opcional falhou — mas nunca se a trava legal
         #       ou o passo dos canais falharam (aí os arquivos podem estar incompletos).
-        if: ${{ !cancelled() && steps.lock.outcome == 'success' && steps.channels.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.channels.outcome == 'success' }}
         run: |
           git config user.name "greedy-bot"
           git config user.email "greedy-bot@users.noreply.github.com"
