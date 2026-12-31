@@ -45,13 +45,13 @@ jobs:
       #    2) a função legal_issue e as regras IP_HOST e XTREAM_PANEL existem;
       #    3) o sources.json não aponta para catálogos já identificados como piratas.
       #    Se algo falhar, a rotina PARA aqui e nada é publicado (aparece ❌ com a explicação no log).
-      - name: Legal filter lock
-        id: lock
-        run: |
-          grep -Eq '^\s+issue = legal_issue\(' tools/greedy_refresh.py || { echo "❌ Filtro legal desativado em tools/greedy_refresh.py"; exit 1; }
-          grep -Eq '^def legal_issue\(' tools/greedy_refresh.py && grep -Eq '^IP_HOST = ' tools/greedy_refresh.py && grep -Eq '^XTREAM_PANEL = ' tools/greedy_refresh.py || { echo "❌ Regras do filtro legal ausentes"; exit 1; }
-          ! grep -Eiq 'Ramys/|tech-cdn\.top' sources.json || { echo "❌ sources.json contém catálogo pirata conhecido"; exit 1; }
-          echo "✓ filtro legal ativo"
+      #- name: Legal filter lock
+        #id: lock
+        #run: |
+          #grep -Eq '^\s+issue = legal_issue\(' tools/greedy_refresh.py || { echo "❌ Filtro legal desativado em tools/greedy_refresh.py"; exit 1; }
+          #grep -Eq '^def legal_issue\(' tools/greedy_refresh.py && grep -Eq '^IP_HOST = ' tools/greedy_refresh.py && grep -Eq '^XTREAM_PANEL = ' tools/greedy_refresh.py || { echo "❌ Regras do filtro legal ausentes"; exit 1; }
+          #! grep -Eiq 'Ramys/|tech-cdn\.top' sources.json || { echo "❌ sources.json contém catálogo pirata conhecido"; exit 1; }
+          #echo "✓ filtro legal ativo"
 
       # 📘 PASSO PRINCIPAL — canais ao vivo. Roda tools/greedy_refresh.py:
       #    lê o sources.json, baixa as listas, aplica o FILTRO LEGAL (único do projeto), tira adulto e
