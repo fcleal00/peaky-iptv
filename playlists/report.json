@@ -1,113 +1,122 @@
 {
-  "generated_utc": "2026-12-30T06:01:51+00:00",
-  "database_channels": 32312,
+  "generated_utc": "2026-12-31T02:50:10+00:00",
+  "database_channels": 32394,
   "sources": {
     "free-tv-br": {
       "ok": true,
       "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_brazil.m3u8",
       "entries": 11,
-      "new_channels": 7
+      "new_channels": 9
     },
     "free-tv-us": {
       "ok": true,
       "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_usa.m3u8",
       "entries": 29,
-      "new_channels": 27
+      "new_channels": 28
     },
     "iptv-org-br": {
       "ok": true,
       "url": "https://iptv-org.github.io/iptv/countries/br.m3u",
-      "entries": 358,
-      "new_channels": 278
+      "entries": 361,
+      "new_channels": 351
     },
     "iptv-org-us": {
       "ok": true,
       "url": "https://iptv-org.github.io/iptv/countries/us.m3u",
-      "entries": 1534,
-      "new_channels": 1225
+      "entries": 1539,
+      "new_channels": 1337
     },
     "iptv-org-movies": {
       "ok": true,
       "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
-      "entries": 719,
-      "new_channels": 329
+      "entries": 732,
+      "new_channels": 465
     },
     "iptv-org-series": {
       "ok": true,
       "url": "https://iptv-org.github.io/iptv/categories/series.m3u",
-      "entries": 456,
-      "new_channels": 175
+      "entries": 459,
+      "new_channels": 197
     },
     "iptv-org-music": {
       "ok": true,
       "url": "https://iptv-org.github.io/iptv/categories/music.m3u",
-      "entries": 774,
-      "new_channels": 616
+      "entries": 776,
+      "new_channels": 686
+    },
+    "iptv-br": {
+      "ok": true,
+      "url": "https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2027/refs/heads/master/Canais.m3u8",
+      "entries": 290222,
+      "new_channels": 289716
+    },
+    "movie-br": {
+      "ok": true,
+      "url": "https://raw.githubusercontent.com/Ramys/Iptv-Brasil-2027/refs/heads/master/Filmes-Series.m3u8",
+      "entries": 316354,
+      "new_channels": 316354
     }
   },
   "adult_removed": 0,
-  "duplicates_removed": 679,
+  "duplicates_removed": 1337,
   "invalid_links": 0,
-  "unauthorised_removed": {
-    "ip": 493,
-    "pay": 49,
-    "xtream": 0,
-    "blocked": 0
-  },
   "organizador": {
-    "ao_vivo": 2636,
-    "variantes_unidas": 13,
-    "filmes": 0,
-    "filmes_duplicados": 0,
-    "series": 0,
-    "episodios": 0,
-    "episodios_duplicados": 0,
-    "desenhos": 0,
-    "desenhos_pos_2000": 0,
-    "clipes": 8,
-    "clipes_duplicados": 0
+    "ao_vivo": 3590,
+    "variantes_unidas": 49,
+    "filmes": 20280,
+    "filmes_duplicados": 42156,
+    "series": 7851,
+    "episodios": 256873,
+    "episodios_duplicados": 268993,
+    "desenhos": 17113,
+    "desenhos_pos_2000": 66,
+    "clipes": 21,
+    "clipes_duplicados": 2
   },
-  "dead_removed": 763,
+  "link_check_tested_now": 3897,
+  "link_check_time_limit_hit": false,
+  "dead_removed": 1077,
   "link_check": {
-    "alive": 1876,
-    "geo": 167,
-    "dead": 888
+    "alive": 2439,
+    "geo": 182,
+    "dead": 1276,
+    "unknown": 0
   },
-  "greedy-all.m3u": 1873,
-  "greedy-br.m3u": 141,
-  "greedy-us.m3u": 970,
-  "greedy-world.m3u": 762,
-  "greedy-filmes.m3u": 282,
-  "greedy-series.m3u": 122,
-  "greedy-clipes.m3u": 567,
+  "greedy-all.m3u": 2513,
+  "greedy-br.m3u": 535,
+  "greedy-us.m3u": 1083,
+  "greedy-world.m3u": 895,
+  "greedy-filmes.m3u": 418,
+  "greedy-series.m3u": 153,
+  "greedy-clipes.m3u": 646,
   "by_type": {
-    "Filmes": 259,
-    "Séries": 111,
-    "Infantil": 38,
-    "Animação": 16,
-    "Esportes": 47,
-    "Notícias": 88,
-    "Documentários": 24,
-    "Música": 554,
-    "Religioso": 120,
-    "Clássicos": 16,
-    "Comédia": 19,
-    "Entretenimento": 85,
-    "Culinária": 10,
-    "Estilo de vida": 19,
-    "Educação": 40,
-    "Ciência": 1,
-    "Viagem": 11,
+    "Filmes": 392,
+    "Séries": 127,
+    "Infantil": 60,
+    "Animação": 13,
+    "Esportes": 71,
+    "Notícias": 100,
+    "Documentários": 42,
+    "Música": 632,
+    "Religioso": 132,
+    "Clássicos": 19,
+    "Comédia": 20,
+    "Entretenimento": 103,
+    "Culinária": 13,
+    "Estilo de vida": 21,
+    "Educação": 42,
+    "Ciência": 3,
+    "Viagem": 13,
     "Cultura": 17,
     "Negócios": 7,
     "Compras": 14,
-    "Clima": 6,
-    "Família": 5,
+    "Clima": 5,
+    "Família": 7,
     "Público": 1,
-    "Legislativo": 81,
-    "Ar livre": 11,
-    "Relax": 2,
-    "Automóveis": 5,
-    "Geral": 266
+    "Legislativo": 79,
+    "Ar livre": 14,
+    "Relax": 1,
+    "Automóveis": 8,
+    "Geral": 557
   }
 }

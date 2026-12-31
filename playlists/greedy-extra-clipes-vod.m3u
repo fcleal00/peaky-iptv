@@ -1,17 +1,46 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/fcleal00/peaky-iptv/main/playlists/epg.xml.gz"
+#EXTINF:-1 tvg-logo="" group-title="Clipes",ABM axé music BA
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594819.ts
+#EXTINF:-1 tvg-logo="" group-title="Clipes",Antenne Bayern Coffee Music Alemanha
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594759.ts
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png?lock=720x540" group-title="Clipes",B4U Music
+http://163.61.226.31:9981/stream/channelid/494430938?profile=pass
+#EXTINF:-1 tvg-logo="https://i.imgur.com/swFzesA.png" group-title="Clipes",BOX TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://213.91.179.28:8000/play/a0an
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vrSFUwv.png" group-title="Clipes",Claro Musica TV
+http://45.171.64.30:6060/play/a010
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pgCA35z.png" group-title="Clipes",Deluxe Lounge
 https://jmp2.uk/stvp-CHAJ0500413A
+#EXTINF:-1 tvg-logo="https://i.imgur.com/LdeA1Cn.png" group-title="Clipes",DM Sat
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://85.14.32.26:8800/udp/239.100.10.40:5000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Gbaxq6P.png" group-title="Clipes",Hit Mix Music
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://213.91.179.28:8000/play/a0cl
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Hitradio_%C3%963.svg/960px-Hitradio_%C3%963.svg.png" group-title="Clipes",Hitradio O3
 https://studiocam-oe3.mdn.ors.at/orf/studiocam_oe3/q6a/manifest.mpd
 #EXTINF:-1 tvg-logo="https://i.imgur.com/btvyrzr.png" group-title="Clipes",Idjtv
 https://best-str.umn.cdn.united.cloud/stream?channel=idjhd&p=In$trum300na765ta&player=m3u8&sp=idjtv&stream=hp1400&u=idjtv
+#EXTINF:-1 tvg-logo="http://2.bp.blogspot.com/-YLvYyrLM0Tc/XmQENo4hcuI/AAAAAAAACQs/jKWMWXYMuvIhu7iXvLJCm-9BEONKMcqxwCK4BGAYYCw/s400/MULTICHO.png" group-title="Clipes",Multishow
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8975.ts
 #EXTINF:-1 tvg-logo="https://i.ibb.co/cSHpm7qf/Music-Box.webp" group-title="Clipes",Music Box
 http://antm.dynu.net:14285/rtp/232.84.3.144:9588
+#EXTINF:-1 tvg-logo="" group-title="Clipes",Music Five SP
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594770.ts
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pbHuUuV.png" group-title="Clipes",Myx
 https://tinyurl.com/MYXTVPH
 #EXTINF:-1 tvg-logo="https://i.ibb.co/BKB9mv1K/NH-Bolly-Raga.png" group-title="Clipes",NH BollyRaga
 https://jmp2.uk/stvp-IN460001373
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2xDVwOh.png" group-title="Clipes",NRJ Hits
 https://test.946985.filegear-sg.me/proxy/a23981548880f405
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NVxHxJn.png" group-title="Clipes",TeleHit
+http://186.148.196.100:8000/play/a01s
+#EXTINF:-1 tvg-logo="http://udiwebsistem.com.br/logos/radios/radio%20topmusical.jpg" group-title="Clipes",TOP Musical WEB Radio
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594681.ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/G5bNH48/Traditional-TV-HD.png" group-title="Clipes",Traditional TV
+http://83.103.149.75:8085/udp/239.30.0.9:4000
+#EXTINF:-1 tvg-logo="https://i.imgur.com/WIACJSy.png" group-title="Clipes",V Classic TV
+http://186.148.196.100:8000/play/a02z
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s144078_ld_h15_aa.png?lock=720x540" group-title="Clipes",Vijay Takkar APAC
 https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd
