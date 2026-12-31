@@ -56,13 +56,13 @@ LABEL_OTHER = "Mundo"
 #      \b = início/fim de palavra · | = "ou" · re.I = ignora maiúsculas/minúsculas.
 #    Atenção: re.compile() precisa SEMPRE de um padrão dentro dos parênteses; vazio dá erro.
 # Legal filter: pay-TV channels only reach free lists through unauthorised restreams.
-#PAY_TV = re.compile(r"\b(telecine|hbo|cinemax|showtime|starz|axn|espn|sportv|premiere|combate|megapix|tnt|warner channel|"
-#                    r"space|sony channel|universal tv|studio universal|fox( sports| channel|\b)|discovery|history( channel)?|a&e|"
-#                    r"lifetime|globonews|multishow|gnt|canal brasil|gloob|cartoon network|disney( channel| junior| xd)?|"
-#                    r"nickelodeon|paramount network|star channel|amc|bandsports|dazn|sky sports|bein|eleven sports)\b", re.I)
-#FAST_HOSTS = ("jmp2.uk", "pluto.tv", "amagi.tv", "samsung", "roku", "plex.tv", "wurl", "xumo", "tubi", "stirr",
-#              "redbox", "lg", "vizio", "rakuten", "youtube", "akamaized.net")
-#IP_HOST = re.compile(r"^[a-z]+://(\d{1,3}\.){3}\d{1,3}([:/]|$)", re.I)
+PAY_TV = re.compile(r"\b(telecine|hbo|cinemax|showtime|starz|axn|espn|sportv|premiere|combate|megapix|tnt|warner channel|"
+                    r"space|sony channel|universal tv|studio universal|fox( sports| channel|\b)|discovery|history( channel)?|a&e|"
+                    r"lifetime|globonews|multishow|gnt|canal brasil|gloob|cartoon network|disney( channel| junior| xd)?|"
+                    r"nickelodeon|paramount network|star channel|amc|bandsports|dazn|sky sports|bein|eleven sports)\b", re.I)
+FAST_HOSTS = ("jmp2.uk", "pluto.tv", "amagi.tv", "samsung", "roku", "plex.tv", "wurl", "xumo", "tubi", "stirr",
+              "redbox", "lg", "vizio", "rakuten", "youtube", "akamaized.net")
+IP_HOST = re.compile(r"^[a-z]+://(\d{1,3}\.){3}\d{1,3}([:/]|$)", re.I)
 # 📘 3) XTREAM_PANEL: formato de painel "Xtream Codes" de IPTV revendido, com usuário e senha no link:
 #       http://servidor:80/USUARIO/SENHA/81599.ts        (canal ao vivo)
 #       http://servidor:80/movie/USUARIO/SENHA/123.mp4   (filme)   /series/... (episódio)
@@ -70,19 +70,19 @@ LABEL_OTHER = "Mundo"
 #    (O app continua aceitando um Xtream SEU, contratado, pela aba Listas → Xtream.)
 #    \d{1,7} = id de 1 a 7 dígitos; (?!streams?/) evita confundir com servidores de vídeo legítimos
 #    (Wowza, Ant Media) que usam caminhos parecidos, como /live/tvhugo/stream/2.m3u8.
-#XTREAM_PANEL = re.compile(r"^https?://[^/]+(/(movie|series)/[^/]+/[^/]+/\d{1,7}\.\w+"
-#                          r"|:\d+/(live/)?[^/]+/(?!streams?/)[^/]+/\d{1,7}(\.ts|\.m3u8)?)$", re.I)
+XTREAM_PANEL = re.compile(r"^https?://[^/]+(/(movie|series)/[^/]+/[^/]+/\d{1,7}\.\w+"
+                          r"|:\d+/(live/)?[^/]+/(?!streams?/)[^/]+/\d{1,7}(\.ts|\.m3u8)?)$", re.I)
 
 
 # 📘 Função = bloco de código reutilizável. Recebe o nome e o link do canal e devolve
 #    o motivo do bloqueio ("ip", "xtream" ou "pay") ou None (Python para "nada") quando está tudo certo.
-#def legal_issue(name, url):
-#    """'ip' for bare-IP restream hosts, 'pay' for pay-TV channels outside official FAST hosts, else None."""
-#    if IP_HOST.match(url): return "ip"
-#    if XTREAM_PANEL.match(url): return "xtream"
-#    host = re.sub(r"^[a-z]+://", "", url.lower()).split("/")[0]
-#    if PAY_TV.search(name) and not any(h in host for h in FAST_HOSTS): return "pay"
-#    return None
+def legal_issue(name, url):
+    """'ip' for bare-IP restream hosts, 'pay' for pay-TV channels outside official FAST hosts, else None."""
+    if IP_HOST.match(url): return "ip"
+    if XTREAM_PANEL.match(url): return "xtream"
+    host = re.sub(r"^[a-z]+://", "", url.lower()).split("/")[0]
+    if PAY_TV.search(name) and not any(h in host for h in FAST_HOSTS): return "pay"
+    return None
 
 
 # 📘 Lê o sources.json. json.load() converte o texto JSON (true/false) em Python (True/False)
@@ -253,6 +253,7 @@ def to_m3u(chs, epg=OWN_EPG):
         if c["logo"]: tags.append(f'tvg-logo="{c["logo"]}"')
         tags += [f'tvg-country="{c["country"]}"', f'group-title="{c["type"]}"']
         if len(c["types"]) > 1: tags.append(f'tvg-categories="{";".join(c["types"])}"')
+        if c.get("sources", 1) > 1: tags.append(f'x-sources="{c["sources"]}"')   # v2.4: em quantas fontes o canal aparece
         flag = (" [Geo-blocked]" if c["geo"] else "") + (" [Not 24/7]" if c["part_time"] else "")
         lines.append(f'#EXTINF:-1 {" ".join(tags)},{c["name"]}{flag}')
         lines += c["opts"]
@@ -342,8 +343,8 @@ def main():
     db = load_database()
     report = {"generated_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
               "database_channels": len(db), "sources": {}, "adult_removed": 0,
-              "duplicates_removed": 0, "invalid_links": 0}
-#              "unauthorised_removed": {"ip": 0, "pay": 0, "xtream": 0, "blocked": 0}}
+              "duplicates_removed": 0, "invalid_links": 0,
+              "unauthorised_removed": {"ip": 0, "pay": 0, "xtream": 0, "blocked": 0}}
     merged, seen_url, seen_id = [], set(), {}
     for src in SOURCES:
         text = used = err = None
@@ -364,8 +365,8 @@ def main():
             clean, name_country, quality, lang = clean_name(clean)
             # 📘 Cada canal passa pelo filtro legal antes de ser classificado. Se tiver problema,
             #    soma no relatório (report.json → unauthorised_removed) e "continue" pula para o próximo.
-            #issue = legal_issue(clean, url) or ("blocked" if any(b in clean.lower() for b in BLOCKED) else None)
-            #if issue: report["unauthorised_removed"][issue] += 1; continue
+            issue = legal_issue(clean, url) or ("blocked" if any(b in clean.lower() for b in BLOCKED) else None)
+            if issue: report["unauthorised_removed"][issue] += 1; continue
             typ, types, nsfw = classify(clean, at.get("tvg-id", ""), at.get("group-title", ""), db)
             if nsfw: report["adult_removed"] += 1; continue
             key = url.split("?")[0].rstrip("/").lower()
@@ -403,6 +404,7 @@ def main():
             options = [c] + c["alternates"]
             pick = next((s for s in options if s.get("status") in ("alive", "unknown")), None) or next((s for s in options if s.get("status") == "geo"), None)
             if pick:
+                pick["sources"] = 1 + len(c["alternates"])
                 pick["geo"] = pick["geo"] or pick["status"] == "geo"
                 pick["type"], pick["types"] = c["type"], c["types"]
                 final.append(pick)
@@ -410,6 +412,8 @@ def main():
         report["link_check"] = {s: sum(1 for c in streams if c.get("status") == s) for s in ("alive", "geo", "dead", "unknown")}
         merged = final
 
+    for c in merged:
+        c.setdefault("sources", 1 + len(c.get("alternates", [])))   # v2.4: canal presente em várias listas = mais popular
     order = list(TYPES.values())
     # 📘 v2: dentro de cada tipo, canais que funcionam em qualquer lugar e 24 h vêm antes dos bloqueados/temporários.
     merged.sort(key=lambda c: ({"BR": 0, "US": 1}.get(c["country"], 2), order.index(c["type"]),

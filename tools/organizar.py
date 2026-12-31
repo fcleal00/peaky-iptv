@@ -460,7 +460,7 @@ PD_MAX_YEAR = 1990
 #    7. (v2.3) Cache compactado (tmdb-cache.json.gz): ~5× menor, longe do limite de 100 MB por arquivo do GitHub.
 #    8. (v2.3) Respeita o relógio do workflow: se existir JOB_DEADLINE (definido no 1º passo do daily-refresh.yml),
 #       TMDB e teste de links param a tempo de sobrar RESERVE_MIN minutos para os passos finais e o commit.
-RATE, BUDGET, MISS_DAYS, WORKERS, MINUTES, RESERVE_MIN = 38, 150000, 30, 16, 45, 6
+RATE, BUDGET, MISS_DAYS, WORKERS, MINUTES, RESERVE_MIN = 38, 150000, 30, 16, 45, 8
 
 
 def time_left():
@@ -640,7 +640,8 @@ class TMDB:
                     "poster": TMDB_IMG + best["poster_path"] if best.get("poster_path") else "",
                     "genres": [self.genres.get(g, "") for g in best.get("genre_ids", [])[:3] if self.genres.get(g)],
                     "rating": round(best.get("vote_average") or 0, 1),
-                    "votes": int(best.get("vote_count") or 0)}   # v2: nº de votos → nota ponderada nos apps
+                    "votes": int(best.get("vote_count") or 0),   # v2: nº de votos → nota ponderada nos apps
+                    "pop": round(best.get("popularity") or 0, 1)}  # v2.4: popularidade TMDB (procura recente)
         self.cache[ck] = info or {"miss": self.today}
         return info
 
@@ -704,6 +705,8 @@ def _apply(attrs, info):
         attrs["tvg-rating"] = info["rating"]
     if info.get("votes"):                    # v2: cache antigo não tem; os apps assumem poucos votos
         attrs["tvg-votes"] = info["votes"]
+    if info.get("pop"):                      # v2.4: usado para escolher o que entra nas listas leves do Roku
+        attrs["tvg-popularity"] = info["pop"]
     attrs["tvg-logo"] = info["poster"]
 
 
