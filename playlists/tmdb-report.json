@@ -1,12 +1,12 @@
 {
   "greedy-desenhos-vod.m3u": {
     "com_metadados": 295,
-    "itens": 299,
-    "removidos_total": 4,
+    "itens": 295,
+    "removidos_total": 0,
     "removidos_falsos": 0,
-    "removidos_sem_poster": 1,
+    "removidos_sem_poster": 0,
     "removidos_ano_suspeito": 0,
-    "removidos_sem_tmdb": 3,
+    "removidos_sem_tmdb": 0,
     "repetidos_entre_listas": 0,
     "removidos_link_morto": 0
   },
@@ -19,7 +19,7 @@
     "removidos_ano_suspeito": 0,
     "removidos_sem_tmdb": 943,
     "repetidos_entre_listas": 564,
-    "removidos_link_morto": 2
+    "removidos_link_morto": 4
   },
   "greedy-extra-filmes-vod.m3u": {
     "com_metadados": 17110,
@@ -41,7 +41,7 @@
     "removidos_ano_suspeito": 0,
     "removidos_sem_tmdb": 44121,
     "repetidos_entre_listas": 2211,
-    "removidos_link_morto": 57
+    "removidos_link_morto": 58
   },
   "greedy-filmes-vod.m3u": {
     "com_metadados": 219,
@@ -55,14 +55,14 @@
     "removidos_link_morto": 0
   },
   "greedy-loc-vod.m3u": {
-    "com_metadados": 381,
-    "itens": 426,
-    "removidos_total": 45,
-    "removidos_falsos": 0,
-    "removidos_sem_poster": 2,
+    "com_metadados": 377,
+    "itens": 1048,
+    "removidos_total": 671,
+    "removidos_falsos": 13,
+    "removidos_sem_poster": 319,
     "removidos_ano_suspeito": 0,
-    "removidos_sem_tmdb": 43,
-    "repetidos_entre_listas": 0,
+    "removidos_sem_tmdb": 339,
+    "repetidos_entre_listas": 5,
     "removidos_link_morto": 0
   },
   "greedy-series-vod.m3u": {
@@ -78,12 +78,12 @@
   },
   "greedy-wikiflix-vod.m3u": {
     "com_metadados": 801,
-    "itens": 818,
-    "removidos_total": 17,
+    "itens": 801,
+    "removidos_total": 0,
     "removidos_falsos": 0,
-    "removidos_sem_poster": 2,
+    "removidos_sem_poster": 0,
     "removidos_ano_suspeito": 0,
-    "removidos_sem_tmdb": 15,
+    "removidos_sem_tmdb": 0,
     "repetidos_entre_listas": 0,
     "removidos_link_morto": 0
   },
@@ -93,6 +93,6 @@
   "greedy-extra-clipes-vod.m3u": {
     "removidos_link_morto": 0
   },
-  "consultas_tmdb": 5367,
+  "consultas_tmdb": 5320,
   "consultas_adiadas": "não"
 }
