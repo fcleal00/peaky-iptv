@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T12:45:46+00:00",
+  "generated_utc": "2027-01-01T15:45:15+00:00",
   "database_channels": 32400,
   "sources": {
     "free-tv-br": {
@@ -73,7 +73,7 @@
     "clipes": 20,
     "clipes_duplicados": 2
   },
-  "link_check_tested_now": 18,
+  "link_check_tested_now": 0,
   "link_check_time_limit_hit": false,
   "dead_removed": 1085,
   "link_check": {
