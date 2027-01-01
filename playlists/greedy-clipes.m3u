@@ -63,7 +63,7 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594650.ts
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594642.ts
 #EXTINF:-1 tvg-chno="32" tvg-logo="http://neofeed.com.br/wp-content/uploads/2022/09/radio-2-v.jpg" tvg-country="BR" group-title="Música",RADIO Sertanejo RomÃ¢ntico
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594643.ts
-#EXTINF:-1 tvg-chno="33" tvg-id="TraceBrazuca.fr@HD" tvg-logo="https://i.imgur.com/DFBocPu.png" tvg-country="BR" group-title="Música",Trace Brazuca
+#EXTINF:-1 tvg-chno="33" tvg-id="TraceBrazuca.fr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b7/Trace_Brasil_logo.PNG" tvg-country="BR" group-title="Música",Trace Brazuca
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
 #EXTINF:-1 tvg-chno="34" tvg-id="MCMPop.fr@SD" tvg-logo="https://i.imgur.com/j31lBL7.png" tvg-country="BR" group-title="Música",MCM Pop [Geo-blocked]
 http://176.65.153.78:8201/play/a070/index.m3u8
@@ -1028,7 +1028,7 @@ http://hls.tmacaraibes.com/live/index.m3u8
 https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiMzUzNGNiZTAtNWY4MS00ZmU4LWE1NGYtYjgyMjJmMTM3ZmZjIiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ%3D%3D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8
 #EXTINF:-1 tvg-chno="508" tvg-id="TodayRadio.lu@SD" tvg-logo="https://i.imgur.com/O1c6wpt.png" tvg-country="LU" group-title="Música",Today Radio
 https://stream.rtl.lu/data/live/tele/rtltodayradio/playlist.m3u8
-#EXTINF:-1 tvg-chno="509" tvg-id="TopEstradaTV.mk@SD" tvg-logo="https://i.imgur.com/0Dh1FJZ.png" tvg-country="MK" group-title="Música",TopEstrada TV
+#EXTINF:-1 tvg-chno="509" tvg-id="TopEstradaTV.mk@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu5Regf9pPTMfNnFdU23otlXsvGzUmjsuHxfYaTdrWwA&s" tvg-country="MK" group-title="Música",TopEstrada TV
 http://live.topestrada.com/live/topestrada/playlist.m3u8
 #EXTINF:-1 tvg-chno="510" tvg-id="Totalmusic.uk@HD" tvg-logo="https://static.elektamedia.com/ch/tmc_main.png" tvg-country="UK" group-title="Música",Totalmusic
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
