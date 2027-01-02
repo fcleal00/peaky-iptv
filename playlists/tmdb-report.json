@@ -1,13 +1,13 @@
 {
   "greedy-desenhos-vod.m3u": {
-    "com_metadados": 340,
-    "itens": 526,
-    "removidos_total": 186,
+    "com_metadados": 309,
+    "itens": 313,
+    "removidos_total": 4,
     "removidos_falsos": 0,
-    "removidos_sem_poster": 23,
-    "removidos_ano_suspeito": 1,
-    "removidos_sem_tmdb": 162,
-    "repetidos_entre_listas": 27,
+    "removidos_sem_poster": 1,
+    "removidos_ano_suspeito": 0,
+    "removidos_sem_tmdb": 3,
+    "repetidos_entre_listas": 0,
     "removidos_link_morto": 0
   },
   "greedy-extra-desenhos-vod.m3u": {
@@ -30,7 +30,7 @@
     "removidos_ano_suspeito": 0,
     "removidos_sem_tmdb": 3111,
     "repetidos_entre_listas": 592,
-    "removidos_link_morto": 1
+    "removidos_link_morto": 5
   },
   "greedy-extra-series-vod.m3u": {
     "com_metadados": 212372,
@@ -41,7 +41,7 @@
     "removidos_ano_suspeito": 0,
     "removidos_sem_tmdb": 44121,
     "repetidos_entre_listas": 2211,
-    "removidos_link_morto": 69
+    "removidos_link_morto": 79
   },
   "greedy-filmes-vod.m3u": {
     "com_metadados": 219,
@@ -55,14 +55,14 @@
     "removidos_link_morto": 0
   },
   "greedy-loc-vod.m3u": {
-    "com_metadados": 432,
-    "itens": 1198,
-    "removidos_total": 766,
-    "removidos_falsos": 17,
-    "removidos_sem_poster": 331,
-    "removidos_ano_suspeito": 1,
-    "removidos_sem_tmdb": 417,
-    "repetidos_entre_listas": 6,
+    "com_metadados": 381,
+    "itens": 426,
+    "removidos_total": 45,
+    "removidos_falsos": 0,
+    "removidos_sem_poster": 2,
+    "removidos_ano_suspeito": 0,
+    "removidos_sem_tmdb": 43,
+    "repetidos_entre_listas": 0,
     "removidos_link_morto": 0
   },
   "greedy-series-vod.m3u": {
@@ -77,14 +77,14 @@
     "removidos_link_morto": 0
   },
   "greedy-wikiflix-vod.m3u": {
-    "com_metadados": 912,
-    "itens": 1293,
-    "removidos_total": 381,
-    "removidos_falsos": 1,
-    "removidos_sem_poster": 48,
+    "com_metadados": 804,
+    "itens": 821,
+    "removidos_total": 17,
+    "removidos_falsos": 0,
+    "removidos_sem_poster": 2,
     "removidos_ano_suspeito": 0,
-    "removidos_sem_tmdb": 332,
-    "repetidos_entre_listas": 91,
+    "removidos_sem_tmdb": 15,
+    "repetidos_entre_listas": 0,
     "removidos_link_morto": 0
   },
   "greedy-clipes-vod.m3u": {

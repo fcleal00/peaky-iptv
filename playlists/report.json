@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2027-01-02T05:28:14+00:00",
-  "database_channels": 32402,
+  "generated_utc": "2027-01-02T11:26:19+00:00",
+  "database_channels": 32404,
   "sources": {
     "free-tv-br": {
       "ok": true,
@@ -73,28 +73,28 @@
     "clipes": 20,
     "clipes_duplicados": 2
   },
-  "link_check_tested_now": 0,
+  "link_check_tested_now": 22,
   "link_check_time_limit_hit": false,
-  "dead_removed": 1114,
+  "dead_removed": 1116,
   "link_check": {
-    "alive": 2398,
+    "alive": 2396,
     "geo": 94,
-    "dead": 1347,
+    "dead": 1354,
     "unknown": 0
   },
-  "greedy-all.m3u": 2428,
-  "greedy-br.m3u": 493,
-  "greedy-us.m3u": 1040,
+  "greedy-all.m3u": 2426,
+  "greedy-br.m3u": 492,
+  "greedy-us.m3u": 1039,
   "greedy-world.m3u": 895,
-  "greedy-filmes.m3u": 412,
-  "greedy-series.m3u": 154,
+  "greedy-filmes.m3u": 411,
+  "greedy-series.m3u": 153,
   "greedy-clipes.m3u": 643,
   "by_type": {
-    "Filmes": 386,
+    "Filmes": 385,
     "Séries": 131,
     "Infantil": 56,
     "Animação": 16,
-    "Esportes": 72,
+    "Esportes": 71,
     "Notícias": 103,
     "Documentários": 43,
     "Música": 630,
