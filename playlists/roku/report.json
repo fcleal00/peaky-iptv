@@ -1,35 +1,35 @@
 {
  "br.m3u": {
-  "total": 533,
-  "no_roku": 533,
+  "total": 493,
+  "no_roku": 493,
   "em_alta": 2,
-  "com_guia": 22
+  "com_guia": 30
  },
  "us.m3u": {
-  "total": 1082,
-  "no_roku": 1082,
-  "em_alta": 7,
-  "com_guia": 240
+  "total": 1040,
+  "no_roku": 1040,
+  "em_alta": 5,
+  "com_guia": 239
  },
  "world.m3u": {
-  "total": 894,
-  "no_roku": 894,
+  "total": 895,
+  "no_roku": 895,
   "com_guia": 10
  },
  "filmes.m3u": {
-  "total": 17902,
+  "total": 17965,
   "no_roku": 3000,
-  "em_alta": 23,
+  "em_alta": 20,
   "anos": "1902–2026"
  },
  "series.m3u": {
-  "total": 210206,
-  "no_roku": 10047,
-  "em_alta": 25,
+  "total": 210246,
+  "no_roku": 10049,
+  "em_alta": 29,
   "anos": "1959–2027"
  },
  "desenhos.m3u": {
-  "total": 15867,
+  "total": 15886,
   "no_roku": 3000,
   "anos": "2000–2026"
  },

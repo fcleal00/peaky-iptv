@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T15:46:27+00:00",
+  "generated_utc": "2027-01-02T00:37:38+00:00",
   "greedy-filmes-vod.m3u": {
     "items": 300,
     "entries": 299,
@@ -11,13 +11,14 @@
     "without_mp4": 0
   },
   "wikiflix": {
-    "error": "HTTP Error 500: Internal Server Error"
+    "films": 1300,
+    "entries": 1293
   },
   "library_of_congress": {
-    "error": "HTTP Error 403: Forbidden"
+    "entries": 1198
   },
   "desenhos": {
-    "entries": 509
+    "entries": 525
   },
   "clipes": {
     "entries": 164
