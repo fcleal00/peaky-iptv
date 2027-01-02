@@ -40,7 +40,7 @@ function genreTags(g as String) as String
 end function
 
 function base() as String
-    return "https://raw.githubusercontent.com/fcleal00/peaky-iptv/main/playlists/"
+    return "https://raw.githubusercontent.com/fcleal00/greedy-iptv/main/playlists/"
 end function
 
 ' 📘 v2.4 · ordem de CARGA (o Início aparece assim que a 1ª seção chega; as outras vão chegando em segundo plano).
@@ -253,16 +253,12 @@ function parseInf(inf as String) as Object
     for each mt in m.reAttr.MatchAll(inf)
         a[LCase(mt[1])] = mt[2]
     end for
-    ' nome = o que vem depois da primeira vírgula que aparece após o último atributo entre aspas
-    lastQ = -1
-    p = inf.Instr(q)
-    while p >= 0
-        lastQ = p
-        p = inf.Instr(p + 1, q)
-    end while
-    c = inf.Instr(lastQ + 1, ",")
+    ' nome = o que vem depois da primeira vírgula, depois de tirar os atributos (tvg-logo="..." etc.)
+    ' v2.6: antes procurava a última aspa da linha; nomes com aspas ("Shamrock" and "Erin") ficavam sem título
+    bare = m.reAttr.ReplaceAll(inf, "")
+    c = bare.Instr(",")
     name = ""
-    if c >= 0 then name = inf.Mid(c + 1).Trim()
+    if c >= 0 then name = bare.Mid(c + 1).Trim()
     it = {
         name: name, logo: get(a, "tvg-logo"), group: get(a, "group-title"), year: get(a, "tvg-year"),
         genre: get(a, "tvg-genre"), rating: get(a, "tvg-rating"), votes: get(a, "tvg-votes"), country: get(a, "tvg-country"),
